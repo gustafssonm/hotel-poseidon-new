@@ -245,7 +245,7 @@ const translations = {
 "life_curator_tag": "— THE TYRRHENIAN CURATOR",
 "footer_address": "<span class=\"material-symbols-outlined text-secondary text-xl md:text-2xl\">location_on</span> Via Piemonte, Terracina, Italy",
 "footer_phone": "<span class=\"material-symbols-outlined text-secondary text-xl md:text-2xl\">call</span> +39 0773733660",
-"footer_email": "<span class=\"material-symbols-outlined text-secondary text-xl md:text-2xl\">mail</span> hotelposeidon@libero.it",
+"footer_email": "<span class=\"material-symbols-outlined text-secondary text-xl md:text-2xl\">mail</span> info@poseidonterracina.com",
 "alt_logo": "Hotel Poseidon - Terracina",
 "alt_voyage_hero": "Aerial view of the Tyrrhenian Sea",
 "alt_voyage_intro": "Coastal scene",
@@ -331,7 +331,7 @@ const translations = {
 "privacy_section6_title": "6. Informativa sui Cookie",
 "privacy_section6_desc": "Questo sito web utilizza solo \"Cookie Tecnici\". Questi sono strettamente necessari per il corretto funzionamento del sito. Non utilizziamo cookie di profilazione, Google Analytics, Facebook Pixel o qualsiasi tracciamento di terze parti per scopi di marketing. Poiché utilizziamo solo cookie tecnici, non è richiesto alcun consenso preventivo tramite banner ai sensi delle normative italiane.",
 "disclaimer_title": "Disclaimer Email",
-"disclaimer_text": "Le informazioni contenute in questo messaggio sono riservate e destinate esclusivamente al destinatario. La diffusione o copia del contenuto da parte di terzi è vietata ai sensi del Regolamento UE 2016/679 (GDPR) e del D.Lgs. 196/03. Se avete ricevuto questo messaggio per errore, vi preghiamo di eliminarlo e informarci a hotelposeidon@libero.it.",
+"disclaimer_text": "Le informazioni contenute in questo messaggio sono riservate e destinate esclusivamente al destinatario. La diffusione o copia del contenuto da parte di terzi è vietata ai sensi del Regolamento UE 2016/679 (GDPR) e del D.Lgs. 196/03. Se avete ricevuto questo messaggio per errore, vi preghiamo di eliminarlo e informarci a info@poseidonterracina.com.",
 // Cabins Page
 "cabins_hero_subtitle": "Boutique Nautica",
 "cabins_hero_title": "Le Cabine",
