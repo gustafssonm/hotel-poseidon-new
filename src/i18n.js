@@ -527,7 +527,7 @@ const translations = {
 "life_curator_tag": "— IL CURATORE TIRRENICO",
 "footer_address": "<span class=\"material-symbols-outlined text-secondary text-xl md:text-2xl\">location_on</span> Via Piemonte, Terracina, Italia",
 "footer_phone": "<span class=\"material-symbols-outlined text-secondary text-xl md:text-2xl\">call</span> +39 0773733660",
-"footer_email": "<span class=\"material-symbols-outlined text-secondary text-xl md:text-2xl\">mail</span> hotelposeidon@libero.it",
+"footer_email": "<span class=\"material-symbols-outlined text-secondary text-xl md:text-2xl\">mail</span> info@poseidonterracina.com",
 "alt_logo": "Hotel Poseidon - Terracina",
 "alt_voyage_hero": "Veduta aerea del Mar Tirreno",
 "alt_voyage_intro": "Scena costiera",
@@ -613,7 +613,7 @@ const translations = {
 "privacy_section6_title": "6. Cookie-policy",
 "privacy_section6_desc": "Denna webbplats använder endast \"tekniska cookies\". Dessa är absolut nödvändiga för att webbplatsen ska fungera korrekt. Vi använder inte profileringscookies, Google Analytics, Facebook Pixels eller någon spårning från tredje part för marknadsföringsändamål. Eftersom vi endast använder tekniska cookies krävs inget föregående samtycke via en banner enligt italienska regler.",
 "disclaimer_title": "E-postfriskrivning",
-"disclaimer_text": "Informationen i detta meddelande är konfidentiell och endast avsedd för den namngivna mottagaren. All obehörig spridning eller kopiering är förbjuden enligt förordning (EU) 2016/679 (GDPR). Om du har fått detta meddelande av misstag, vänligen radera det och informera oss på hotelposeidon@libero.it. Även om meddelandet har skannats efter virus, påtar vi oss inget ansvar för oupptäckt skadlig kod.",
+"disclaimer_text": "Informationen i detta meddelande är konfidentiell och endast avsedd för den namngivna mottagaren. All obehörig spridning eller kopiering är förbjuden enligt förordning (EU) 2016/679 (GDPR). Om du har fått detta meddelande av misstag, vänligen radera det och informera oss på info@poseidonterracina.com. Även om meddelandet har skannats efter virus, påtar vi oss inget ansvar för oupptäckt skadlig kod.",
 // Cabins Page
 "cabins_hero_subtitle": "Nautisk Boutique",
 "cabins_hero_title": "Hytterna",
