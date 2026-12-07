@@ -56,7 +56,7 @@ const translations = {
 "privacy_section6_title": "6. Cookie Policy",
 "privacy_section6_desc": "This website uses only \"Technical Cookies.\" These are strictly necessary for the site to function correctly. We do not use profiling cookies, Google Analytics, Facebook Pixels, or any third-party tracking for marketing purposes. Because we only use technical cookies, no prior consent via a banner is required under Italian regulations.",
 "disclaimer_title": "Email Disclaimer",
-"disclaimer_text": "This message is confidential and intended solely for the named recipient. Any unauthorized disclosure or copying is prohibited under Regulation (EU) 2016/679 (GDPR). If you received this in error, please delete it and notify us at hotelposeidon@libero.it. While scanned for viruses, we accept no liability for any undetected malware.",
+"disclaimer_text": "This message is confidential and intended solely for the named recipient. Any unauthorized disclosure or copying is prohibited under Regulation (EU) 2016/679 (GDPR). If you received this in error, please delete it and notify us at info@poseidonterracina.com. While scanned for viruses, we accept no liability for any undetected malware.",
 // Cabins Page
 "cabins_hero_subtitle": "Nautical Boutique",
 "cabins_hero_title": "The Cabins",
