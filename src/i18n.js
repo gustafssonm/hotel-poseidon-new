@@ -285,7 +285,7 @@ const translations = {
 "hero_desc": "A soli 50 metri dal mare, dove un modernismo vibrante incontra il ritmo senza tempo delle onde.",
 "opening_weekends_label": "STAGIONE 2027",
 "opening_title": "La nave è in porto. Pronti a salpare ad Aprile 2027.",
-"opening_weekends_date": "La stagione 2026 si è conclusa. Le prenotazioni per il 2027 apriranno a breve.",
+"opening_weekends_date": "Prenotazioni 2027 ora aperte — Riapertura 23 Aprile 2027.",
 "arch_title": "Il Profilo Nautico",
 "arch_desc": "Un capolavoro architettonico pensato per richiamare un incrociatore di design che emerge dalle sabbie di Terracina.",
 "modernism_title": "Modernismo Nautico <span class=\"italic text-secondary\">in Riva al Mare</span>.",
@@ -567,7 +567,7 @@ const translations = {
 "hero_desc": "Beläget bara 50 meter från havet där pulserande modernism möter vågornas tidlösa rytm.",
 "opening_weekends_label": "VI SES I APRIL 2027",
 "opening_title": "Säsongen 2026 är avslutad och vi vilar i hamn inför nästa sommar.",
-"opening_weekends_date": "Bokningen för 2027 öppnar inom kort.",
+"opening_weekends_date": "Bokningen för 2027 är nu öppen — Vi öppnar igen den 23 april 2027.",
 "arch_title": "Det Nautiska Skrovet",
 "arch_desc": "Ett arkitektoniskt mästerverk, skapat för att likna en elegant kryssare som reser sig ur Terracinas sand.",
 "modernism_title": "Nautisk Modernism vid <span class=\"italic text-secondary\">Vattenbrynet</span>.",
@@ -852,6 +852,12 @@ function setLanguage(lang) {
     }
   });
 
+  const beddyLang = lang === 'it' ? 'it' : 'en';
+  const beddyUrl = `https://hotelposeidonterracina.beddy.io/#/(beddy:home)?lang=${beddyLang}`;
+  document.querySelectorAll('a[data-i18n="book_now"]').forEach(btn => {
+    btn.href = beddyUrl;
+  });
+  
   const langLinks = document.querySelectorAll('.lang-link');
   langLinks.forEach(link => {
     if (link.getAttribute('data-lang') === lang) {
