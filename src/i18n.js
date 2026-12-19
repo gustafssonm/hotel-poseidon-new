@@ -878,6 +878,10 @@ function setLanguage(lang) {
   document.querySelectorAll('a[data-i18n="book_now"]').forEach(btn => {
     btn.href = beddyUrl;
   });
+ const beddySlot = document.getElementById('beddy-widget-slot');
+  if (beddySlot) {
+    beddySlot.innerHTML = `<beddy-bar lang="${beddyLang}" widgetcode="9dddb00bb719d"></beddy-bar>`;
+  }
   
   const langLinks = document.querySelectorAll('.lang-link');
   langLinks.forEach(link => {
