@@ -10,7 +10,7 @@ const translations = {
 "hero_desc": "Located just 50 meters from the sea where high-energy modernism meets the timeless rhythm of the waves.",
 "opening_weekends_label": "SEE YOU IN APRIL 2027",
 "opening_title": "The ship is docked. Ready to set sail in April 2027.",
-"opening_weekends_date": "Bookings opening shortly.",
+"opening_weekends_date": "2027 Bookings Now Open — Reopening April 23, 2027.",
 "arch_title": "The Nautical Shell",
 "arch_desc": "A structural masterpiece crafted to mirror a designer cruiser emerging from the Terracina sands.",
 "modernism_title": "Nautical Modernism at the <span class=\"italic text-secondary\">Water's Edge</span>.",
