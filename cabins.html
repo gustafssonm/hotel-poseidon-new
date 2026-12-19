@@ -643,33 +643,6 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            // --- 1. DYNAMIC BOOKING LINK LOGIC ---
-            const updateBookingLinks = () => {
-                const bookButtons = document.querySelectorAll('a[data-i18n="book_now"]');
-                const today = new Date();
-                const openingDate = new Date('2026-04-24');
-                
-                let arrival;
-                let departure;
-
-                if (today < openingDate) {
-                    arrival = '2026-04-24';
-                    departure = '2026-04-26';
-                } else {
-                    const dateOut = new Date(today);
-                    dateOut.setDate(today.getDate() + 2);
-                    arrival = today.toISOString().split('T')[0];
-                    departure = dateOut.toISOString().split('T')[0];
-                }
-
-                const newUrl = `https://booking.ericsoft.com/en/BookingEngine/Book?idh=7B4DD5F39E0A7797&arrival=${arrival}&departure=${departure}&cur=EUR&guests=2280_2280`;
-
-                bookButtons.forEach(btn => {
-                    btn.href = newUrl;
-                });
-            };
-
-            updateBookingLinks();
 
             // --- 2. MOBILE MENU LOGIC ---
             const menuToggle = document.getElementById('menu-toggle');
