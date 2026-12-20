@@ -174,15 +174,15 @@
             <source media="(max-width: 767px)" srcset="assets/hero-vertical.jpg">
     <img alt="Aerial view of Hotel Poseidon ship architecture, pool and the Tyrrhenian Sea" data-i18n="alt_hero" fetchpriority="high" class="w-full h-full object-cover object-center" src="assets/pool-aerial.jpg" referrerPolicy="no-referrer"/>
         </picture>
-        <div class="absolute inset-0 bg-gradient-to-r from-black/55 via-black/20 to-transparent hidden md:block"></div>
-        <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-black/55 via-black/20 to-transparent hidden md:block"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#000d22]/85 via-[#000d22]/35 to-transparent md:from-black/50 md:via-transparent"></div>
     </div>
 
-    <!-- Bottom-Anchored Content + Slim Floating Beddy Bar -->
-    <div class="relative z-20 max-w-7xl w-full mx-auto px-5 md:px-10 pt-36 md:pt-16 pb-5 md:pb-5 flex flex-col gap-6 md:gap-10">
+    <!-- Bottom-Anchored Content + Responsive Booking Bar -->
+    <div class="relative z-20 max-w-7xl w-full mx-auto px-5 md:px-10 pt-64 md:pt-24 pb-6 md:pb-8 flex flex-col gap-5 md:gap-10">
         <!-- Hero Text -->
-        <div class="max-w-xl flex flex-col gap-3 md:gap-4">
-            <span data-i18n="hero_subtitle" class="font-label text-[11px] md:text-xs font-bold text-[#FFEFD6] uppercase tracking-[0.22em] drop-shadow-sm">
+        <div class="max-w-xl flex flex-col gap-2.5 md:gap-4">
+            <span data-i18n="hero_subtitle" class="font-label text-[10px] md:text-xs font-bold text-[#FFEFD6] uppercase tracking-[0.2em] drop-shadow-sm">
                 The Ship of Terracina · Reopening April 23, 2027
             </span>
 
@@ -195,10 +195,30 @@
             </p>
         </div>
 
-        <!-- Slim Floating Beddy Bar (Single-Line Width + Zero Extra Vertical Padding) -->
-        <div class="max-w-5xl w-full mx-auto">
+        <!-- DESKTOP: Real Interactive Horizontal Beddy Bar -->
+        <div class="hidden md:block max-w-5xl w-full mx-auto">
             <div id="beddy-widget-slot" class="bg-white rounded-[12px] shadow-xl px-2 py-0 md:px-3 md:py-0">
                 <beddy-bar lang="en" widgetcode="9dddb00bb719d"></beddy-bar>
+            </div>
+        </div>
+
+        <!-- MOBILE: Sleek Compact Floating Bar (1-Tap to Beddy Calendar, Leaves Ship Bow & Pool Open) -->
+        <div class="md:hidden w-full">
+            <div class="bg-white rounded-[12px] shadow-2xl border-b-2 border-secondary px-4 py-3 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5 min-w-0">
+                    <span class="material-symbols-outlined text-secondary text-xl shrink-0" aria-hidden="true">calendar_month</span>
+                    <div class="flex flex-col min-w-0">
+                        <span data-i18n="direct_bar_season" class="font-label text-[10px] font-bold text-secondary uppercase tracking-wider truncate">
+                            SEASON 2027: REOPENING 23 APRIL
+                        </span>
+                        <span data-i18n="direct_bar_p1" class="font-body text-sm font-bold text-primary truncate">
+                            Best direct rate
+                        </span>
+                    </div>
+                </div>
+                <a data-i18n="book_now" href="https://hotelposeidonterracina.beddy.io/#/(beddy:home)?lang=en" target="_blank" rel="noopener noreferrer" class="bg-secondary hover:opacity-90 text-white px-4 py-2.5 rounded-[8px] font-label text-xs font-bold uppercase tracking-wider shrink-0 transition-opacity">
+                    Book Now
+                </a>
             </div>
         </div>
     </div>
