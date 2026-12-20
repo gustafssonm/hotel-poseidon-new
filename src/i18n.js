@@ -5,7 +5,7 @@ const translations = {
 "nav_life": "TERRACINA LIFE",
 "nav_voyage": "VOYAGE",
 "book_now": "Book Now",
-"hero_title": "Drop anchor at the <br class=\"hidden md:block\"/> Tyrrhenian Coast's <br class=\"hidden md:block\"/> <i class=\"italic font-normal\">coolest ship</i>.",
+"hero_title": "Drop anchor at the <br/> Tyrrhenian Coast's <br class=\"hidden md:block\"/> <i class=\"italic font-normal\">coolest ship</i>.",
 "hero_subtitle": "The Ship of Terracina · Reopening April 23, 2027",
 "direct_bar_label": "DIRECT BOOKING PRIVILEGES:",
 "direct_bar_p1": "Best direct rate",
