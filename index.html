@@ -202,46 +202,19 @@
             </div>
         </div>
 
-       <!-- MOBILE: Stitch-Style Compact 2-Row Booking Card (1-Tap to Beddy) -->
+     <!-- MOBILE: Sleek 1-Row Search Trigger (1-Tap to Beddy Calendar, Zero Fake Inputs) -->
         <div class="md:hidden w-full">
-            <a href="https://hotelposeidonterracina.beddy.io/#/(beddy:home)?lang=en" target="_blank" rel="noopener noreferrer" onclick="this.href='https://hotelposeidonterracina.beddy.io/#/(beddy:home)?lang='+(document.documentElement.lang==='it'?'it':'en')" class="block bg-white text-primary rounded-[12px] px-4 py-3 shadow-2xl border border-outline-variant/60 border-b-2 border-b-secondary">
-                <!-- Row 1: Arrival -> Departure -->
-                <div class="flex items-center justify-between gap-2 pb-2.5 border-b border-outline-variant/50">
-                    <div class="flex items-center gap-2 min-w-0">
-                        <span class="material-symbols-outlined text-lg text-secondary shrink-0" aria-hidden="true">calendar_month</span>
-                        <div class="flex flex-col min-w-0">
-                            <span class="font-label text-[10px] font-bold text-secondary uppercase tracking-wider">CHECK-IN</span>
-                            <span class="font-body text-sm font-bold text-primary whitespace-nowrap">23 Apr 2027</span>
-                        </div>
-                    </div>
-
-                    <span class="material-symbols-outlined text-base text-secondary shrink-0" aria-hidden="true">arrow_forward</span>
-
-                    <div class="flex items-center gap-2 min-w-0">
-                        <span class="material-symbols-outlined text-lg text-secondary shrink-0" aria-hidden="true">calendar_month</span>
-                        <div class="flex flex-col min-w-0">
-                            <span class="font-label text-[10px] font-bold text-secondary uppercase tracking-wider">CHECK-OUT</span>
-                            <span class="font-body text-sm font-bold text-primary whitespace-nowrap">Select dates</span>
-                        </div>
+            <a href="https://hotelposeidonterracina.beddy.io/#/(beddy:home)?lang=en" target="_blank" rel="noopener noreferrer" onclick="this.href='https://hotelposeidonterracina.beddy.io/#/(beddy:home)?lang='+(document.documentElement.lang==='it'?'it':'en')" class="bg-white text-primary rounded-[12px] px-4 py-3 shadow-2xl border border-outline-variant/60 border-b-2 border-b-secondary flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                    <span class="material-symbols-outlined text-xl text-secondary shrink-0" aria-hidden="true">calendar_month</span>
+                    <div class="flex flex-col min-w-0">
+                        <span class="font-body text-sm font-bold text-primary leading-tight">Check 2027 Dates &amp; Rates</span>
+                        <span data-i18n="direct_bar_p1" class="font-label text-[11px] font-semibold text-secondary uppercase tracking-wider mt-0.5 truncate">Best direct rate</span>
                     </div>
                 </div>
-
-                <!-- Row 2: Guests | Best Direct Rate | Search Icon -->
-                <div class="flex items-center justify-between gap-2 pt-2.5">
-                    <div class="flex items-center gap-1.5">
-                        <span class="material-symbols-outlined text-base text-secondary shrink-0" aria-hidden="true">person_outline</span>
-                        <span class="font-body text-xs font-bold text-primary whitespace-nowrap">2 Adults</span>
-                    </div>
-
-                    <div class="flex items-center gap-1.5 pl-2.5 border-l border-outline-variant/60 min-w-0">
-                        <span class="material-symbols-outlined text-base text-secondary shrink-0" aria-hidden="true">verified</span>
-                        <span data-i18n="direct_bar_p1" class="font-body text-xs font-bold text-primary truncate">Best direct rate</span>
-                    </div>
-
-                    <span class="w-9 h-9 rounded-[8px] bg-secondary text-white flex items-center justify-center shrink-0">
-                        <span class="material-symbols-outlined text-lg" aria-hidden="true">search</span>
-                    </span>
-                </div>
+                <span class="w-10 h-10 rounded-[8px] bg-secondary text-white flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-lg" aria-hidden="true">search</span>
+                </span>
             </a>
         </div>
     </div>
