@@ -1,468 +1,871 @@
-<!DOCTYPE html>
-<html class="light" lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <title>Hotel Poseidon | Voyage</title>
-    <meta name="description" content="Chart your course through the South of Rome. An essential guide for the modern voyager exploring Rome, Ponza, Capri, and Pompeii from our base port in Terracina.">
-    <link rel="icon" type="image/png" href="/assets/favicon.png">
-    <link rel="apple-touch-icon" href="/assets/favicon.png">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              "surface-dim": "#dadada",
-              "on-surface-variant": "#43474e",
-              "on-secondary-fixed-variant": "#7d2d00",
-              "on-error": "#ffffff",
-              "primary": "#000d22",
-              "inverse-on-surface": "#f0f1f1",
-              "surface-tint": "#455f88",
-              "primary-fixed-dim": "#adc8f6",
-              "surface-bright": "#f9f9f9",
-              "outline-variant": "#c4c6cf",
-              "on-tertiary-fixed": "#1f1b11",
-              "surface-variant": "#e2e2e2",
-              "on-primary-container": "#718bb7",
-              "secondary-fixed": "#ffdbcd",
-              "inverse-primary": "#adc8f6",
-              "on-primary-fixed": "#001b3c",
-              "error-container": "#ffdad6",
-              "tertiary-fixed-dim": "#cec6b5",
-              "surface-container-high": "#e8e8e8",
-              "on-tertiary": "#ffffff",
-              "tertiary-fixed": "#ebe1d0",
-              "surface-container": "#eeeeee",
-              "tertiary": "#110d05",
-              "on-secondary-fixed": "#360f00",
-              "error": "#ba1a1a",
-              "secondary-container": "#fd6c22",
-              "on-tertiary-container": "#918a7b",
-              "on-secondary": "#ffffff",
-              "surface": "#f9f9f9",
-              "tertiary-container": "#272318",
-              "outline": "#74777f",
-              "background": "#f9f9f9",
-              "on-surface": "#1a1c1c",
-              "inverse-surface": "#2f3131",
-              "on-primary": "#ffffff",
-              "secondary-fixed-dim": "#ffb597",
-              "primary-fixed": "#d5e3ff",
-              "secondary": "#a43d00",
-              "on-error-container": "#93000a",
-              "on-secondary-container": "#591d00",
-              "on-tertiary-fixed-variant": "#4c463a",
-              "primary-container": "#002349",
-              "on-primary-fixed-variant": "#2c476f",
-              "on-background": "#1a1c1c",
-              "surface-container-highest": "#e2e2e2",
-              "surface-container-low": "#f3f3f3",
-              "surface-container-lowest": "#ffffff"
-            },
-            fontFamily: {
-              "headline": ["Noto Serif"],
-              "body": ["Plus Jakarta Sans"],
-              "label": ["Plus Jakarta Sans"]
-            },
-            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
-          },
-        },
-      }
-    </script>
-    <link rel="icon" type="image/png" href="/assets/favicon.png">
-    <link rel="apple-touch-icon" href="/assets/favicon.png">
-    <style>
-        body { font-family: 'Plus Jakarta Sans', sans-serif; }
-        .font-serif { font-family: 'Noto Serif', serif; }
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-        h1, h2, h3, h4 { font-family: 'Noto Serif', serif; }
-        .editorial-shadow {
-            box-shadow: 0 32px 64px -12px rgba(0, 13, 34, 0.04);
-        }
-        .text-vertical {
-            writing-mode: vertical-rl;
-            text-orientation: mixed;
-        }
-    </style>
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyage & Surroundings | Hotel Poseidon Terracina</title>
+  <link rel="canonical" href="https://hotelposeidon-terracina.com/voyage.html">
+  <meta name="description" content="Chart your course from Hotel Poseidon Terracina: Temple of Jupiter Anxur, San Felice Circeo, Sperlonga, Ponza ferries, Rome, Naples, and Pompeii.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Voyage & Surroundings | Hotel Poseidon Terracina">
+  <meta property="og:description" content="Chart your course from Hotel Poseidon Terracina: Temple of Jupiter Anxur, San Felice Circeo, Sperlonga, Ponza ferries, Rome, Naples, and Pompeii.">
+  <meta property="og:url" content="https://hotelposeidon-terracina.com/voyage.html">
+  <meta property="og:image" content="https://hotelposeidon-terracina.com/assets/site/photo-01.jpg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C59B43',
+        'light-primary': '#002433',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#183A4A',
+        'light-on-primary-container': '#E2F3FF',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1A00',
+        'light-tertiary': '#2D1F00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFD6',
+        'light-on-tertiary-container': '#402D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F1',
+        'light-on-background': '#1C1C17',
+        'light-surface': '#FDF9F1',
+        'light-surface-dim': '#DDDAD2',
+        'light-surface-bright': '#FDF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EB',
+        'light-surface-container': '#F1EDE6',
+        'light-surface-container-high': '#ECE8E0',
+        'light-surface-container-highest': '#E6E2DA',
+        'light-on-surface': '#1C1C17',
+        'light-surface-variant': '#DEE3E8',
+        'light-on-surface-variant': '#42484B',
+        'light-outline': '#72787C',
+        'light-outline-variant': '#C2C7CC',
+        'light-inverse-surface': '#31302B',
+        'light-inverse-on-surface': '#F4F0E8',
+        'light-inverse-primary': '#AACBDF',
+        'dark-primary': '#AACBDF',
+        'dark-on-primary': '#113444',
+        'dark-primary-container': '#183A4A',
+        'dark-on-primary-container': '#E2F3FF',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFDBCF',
+        'dark-tertiary': '#EEC064',
+        'dark-on-tertiary': '#402D00',
+        'dark-tertiary-container': '#483300',
+        'dark-on-tertiary-container': '#FFEFD6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14130F',
+        'dark-on-background': '#E6E2DA',
+        'dark-surface': '#14130F',
+        'dark-surface-dim': '#14130F',
+        'dark-surface-bright': '#3A3934',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1C1C17',
+        'dark-surface-container': '#20201B',
+        'dark-surface-container-high': '#2B2A25',
+        'dark-surface-container-highest': '#363530',
+        'dark-on-surface': '#E6E2DA',
+        'dark-surface-variant': '#42484B',
+        'dark-on-surface-variant': '#C2C7CC',
+        'dark-outline': '#8C9196',
+        'dark-outline-variant': '#42484B',
+        'dark-inverse-surface': '#E6E2DA',
+        'dark-inverse-on-surface': '#31302B',
+        'dark-inverse-primary': '#426274',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'Georgia', 'serif'],
+        'headline': ['"Newsreader"', 'Georgia', 'serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['clamp(38px, 3.6vw, 56px)', { lineHeight: '1.08', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-lg-mobile': ['clamp(30px, 6.5vw, 38px)', { lineHeight: '1.12', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-md': ['clamp(30px, 2.8vw, 44px)', { lineHeight: '1.12', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-md-mobile': ['clamp(26px, 5.5vw, 32px)', { lineHeight: '1.16', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['clamp(24px, 2.2vw, 34px)', { lineHeight: '1.18', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'headline-lg-mobile': ['clamp(22px, 4.8vw, 28px)', { lineHeight: '1.2', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['clamp(21px, 1.7vw, 26px)', { lineHeight: '1.22', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['clamp(15px, 1.15vw, 17px)', { lineHeight: '1.6', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500;1,6..72,600&amp;family=Lato:wght@300;400;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    em, .font-headline.italic { font-weight: 400 !important; font-style: italic; }
+  </style>
 </head>
-<body class="bg-surface text-on-surface antialiased">
+<body class="bg-light-surface-container-lowest text-light-on-surface font-body antialiased">
 
-<!-- Top Navigation -->
-<nav class="fixed top-0 w-full z-50 bg-white border-b border-surface-container">
-    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
-        <a href="/" class="flex items-center gap-1 md:gap-2 hover:opacity-80 transition-opacity">
-            <img alt="Hotel Poseidon - Terracina" data-i18n="alt_logo" width="48" height="48" class="h-10 md:h-12 w-auto object-contain" src="/assets/logo.png" />
-            <span class="font-serif italic text-sm md:text-xl text-primary whitespace-nowrap">Hotel Poseidon</span>
+  <div class="min-h-screen flex flex-col" data-stitch-vh="min-h-screen===min-h-screen">
+
+    <!-- SINGLE-ROW EDITORIAL HEADER (MATCHING FLAGSHIP SHELL) -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-40">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 h-16 lg:h-[72px] xl:h-20 flex items-center justify-between gap-2 lg:gap-4 xl:gap-6">
+        <a href="index.html" class="flex items-center gap-2 lg:gap-2.5 xl:gap-3 shrink-0 min-w-0">
+          <img src="assets/site/logo.svg" alt="Hotel Poseidon Compass Rose" width="40" height="40" class="w-8 h-8 lg:w-9 lg:h-9 xl:w-10 xl:h-10 object-contain shrink-0">
+          <span data-design-text-token="headline-sm" class="font-headline italic text-[19px] sm:text-[21px] xl:text-headline-sm text-light-on-surface whitespace-nowrap">Hotel Poseidon</span>
         </a>
-        
-        <div class="hidden md:flex items-center gap-4 lg:gap-8">
-            <a data-i18n="nav_ship" class="font-serif text-sm md:text-base font-medium tracking-[0.1em] lg:tracking-[0.2em] transition-colors duration-300 text-slate-700 hover:text-secondary" href="/">THE SHIP</a>
-            <a data-i18n="nav_cabins" class="font-serif text-sm md:text-base font-medium tracking-[0.1em] lg:tracking-[0.2em] transition-colors duration-300 text-slate-700 hover:text-secondary" href="cabins.html">CABINS</a>
-            <a data-i18n="nav_life" class="font-serif text-sm md:text-base font-medium tracking-[0.1em] lg:tracking-[0.2em] transition-colors duration-300 text-slate-700 hover:text-secondary" href="life.html">TERRACINA LIFE</a>
-            <a data-i18n="nav_voyage" aria-label="Voyage - Travel Guide" class="font-serif text-sm md:text-base font-medium tracking-[0.1em] lg:tracking-[0.2em] transition-colors duration-300 text-secondary font-bold border-b border-secondary/30" href="voyage.html">VOYAGE</a>
-        </div>
 
-        <div class="flex items-center gap-3 md:gap-6">
-            <div class="hidden md:flex items-center gap-4 md:gap-8 font-label text-[10px] md:text-sm tracking-widest font-bold">
-                <a class="lang-link text-secondary border-b border-secondary" href="#" data-lang="en">EN</a>
-                <a class="lang-link text-slate-600 hover:text-primary transition-colors" href="#" data-lang="it">IT</a>
-                <a class="lang-link text-slate-600 hover:text-primary transition-colors" href="#" data-lang="se">SE</a>
-            </div>
-            
-            <a data-i18n="book_now" href="https://hotelposeidonterracina.beddy.io/#/(beddy:home)?lang=en" target="_blank" rel="noopener noreferrer" class="bg-secondary text-on-secondary px-3 py-2 md:px-8 md:py-3 rounded-sm font-label font-bold uppercase tracking-widest text-[10px] md:text-sm hover:opacity-90 transition-all duration-200">
-                Book Now
-            </a>
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-4 xl:gap-7">
+          <a href="index.html#the-ship" class="text-light-on-surface hover:text-light-secondary uppercase tracking-wider xl:tracking-widest whitespace-nowrap transition-colors duration-state-change">
+            <span data-design-text-token="label-md" data-i18n="nav.ship" class="font-label text-[11px] xl:text-label-md font-bold">THE SHIP</span>
+          </a>
+          <a href="index.html#cabins" class="text-light-on-surface hover:text-light-secondary uppercase tracking-wider xl:tracking-widest whitespace-nowrap transition-colors duration-state-change">
+            <span data-design-text-token="label-md" data-i18n="nav.cabins" class="font-label text-[11px] xl:text-label-md font-bold">CABINS</span>
+          </a>
+          <a href="gallery.html" class="text-light-on-surface hover:text-light-secondary uppercase tracking-wider xl:tracking-widest whitespace-nowrap transition-colors duration-state-change">
+            <span data-design-text-token="label-md" data-i18n="nav.gallery" class="font-label text-[11px] xl:text-label-md font-bold">GALLERY</span>
+          </a>
+          <a href="#top" class="text-light-secondary border-b-2 border-light-secondary pb-0.5 uppercase tracking-wider xl:tracking-widest whitespace-nowrap">
+            <span data-design-text-token="label-md" data-i18n="nav.voyage" class="font-label text-[11px] xl:text-label-md font-bold">VOYAGE</span>
+          </a>
+          <a href="index.html#signal-bridge" class="text-light-on-surface hover:text-light-secondary uppercase tracking-wider xl:tracking-widest whitespace-nowrap transition-colors duration-state-change">
+            <span data-design-text-token="label-md" data-i18n="nav.contact" class="font-label text-[11px] xl:text-label-md font-bold">CONTACT</span>
+          </a>
+        </nav>
 
-            <button id="menu-toggle" class="md:hidden text-primary flex items-center" aria-label="Toggle Menu">
-                <span class="material-symbols-outlined text-3xl">menu</span>
+        <div class="flex items-center gap-2 sm:gap-3 lg:gap-4 xl:gap-5 shrink-0">
+          <div class="flex items-center gap-1.5 sm:gap-2.5 lg:gap-2.5 xl:gap-3" role="group" aria-label="Language selection">
+            <button type="button" data-lang-btn="it" aria-pressed="true" class="text-light-secondary border-b-2 border-light-secondary pb-0.5 cursor-pointer">
+              <span data-design-text-token="label-md" class="font-label text-[11px] xl:text-label-md font-bold">IT</span>
             </button>
+            <button type="button" data-lang-btn="en" aria-pressed="false" class="text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md" class="font-label text-[11px] xl:text-label-md font-bold">EN</span>
+            </button>
+            <button type="button" data-lang-btn="fr" aria-pressed="false" class="text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md" class="font-label text-[11px] xl:text-label-md font-bold">FR</span>
+            </button>
+            <button type="button" data-lang-btn="se" aria-pressed="false" class="text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md" class="font-label text-[11px] xl:text-label-md font-bold">SE</span>
+            </button>
+          </div>
+
+          <a href="https://hotelposeidonterracina.beddy.io/#/(beddy:home)?lang=it" target="_blank" rel="noopener noreferrer" data-beddy-link data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-2.5 py-2 sm:px-4 lg:px-4 lg:py-2.5 xl:px-6 xl:py-3 rounded-sm bg-light-secondary hover:bg-dark-secondary-container text-light-on-secondary transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="label-md" data-i18n="cta.bookDirect" class="font-label text-[10px] sm:text-label-sm xl:text-label-md font-bold uppercase tracking-wider xl:tracking-widest">BOOK DIRECT</span>
+          </a>
+
+          <button id="m-nav-toggle" type="button" aria-expanded="false" aria-controls="m-nav-drawer" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-sm text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span id="m-nav-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
         </div>
-    </div>
+      </div>
 
-    <!-- Mobile Menu Overlay -->
-    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] flex flex-col items-center justify-center gap-8 md:hidden transition-transform duration-300 translate-x-full pointer-events-none">
-        <button id="menu-close" class="absolute top-6 right-6 text-primary">
-            <span class="material-symbols-outlined text-4xl">close</span>
-        </button>
-        <div class="flex flex-col items-center gap-6">
-            <a data-i18n="nav_ship" class="font-serif text-lg font-medium tracking-widest text-slate-700 uppercase" href="/">THE SHIP</a>
-            <a data-i18n="nav_cabins" class="font-serif text-lg font-medium tracking-widest text-slate-700 uppercase" href="cabins.html">CABINS</a>
-            <a data-i18n="nav_life" class="font-serif text-lg font-medium tracking-widest text-slate-700 uppercase" href="life.html">TERRACINA LIFE</a>
-            <a data-i18n="nav_voyage" aria-label="Voyage - Travel Guide" class="font-serif text-lg font-medium tracking-widest text-secondary font-bold uppercase" href="voyage.html">VOYAGE</a>
-        </div>
-        
-        <div class="flex items-center gap-8 font-label text-lg tracking-widest font-bold mt-12">
-            <a aria-label="English" class="lang-link text-secondary border-b border-secondary" href="#" data-lang="en">EN</a>
-            <a aria-label="Italian" class="lang-link text-slate-600" href="#" data-lang="it">IT</a>
-            <a aria-label="Swedish" class="lang-link text-slate-600" href="#" data-lang="se">SE</a>
-        </div>
-    </div>
-</nav>
+      <nav id="m-nav-drawer" hidden aria-label="Mobile navigation" class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-5 md:px-6 py-4 flex flex-col gap-2.5 shadow-lg">
+        <a href="index.html#the-ship" class="m-nav-link text-light-on-surface hover:text-light-secondary uppercase tracking-widest py-1.5 transition-colors duration-state-change">
+          <span data-design-text-token="label-md" data-i18n="nav.ship" class="font-label text-label-md">THE SHIP</span>
+        </a>
+        <a href="index.html#cabins" class="m-nav-link text-light-on-surface hover:text-light-secondary uppercase tracking-widest py-1.5 transition-colors duration-state-change">
+          <span data-design-text-token="label-md" data-i18n="nav.cabins" class="font-label text-label-md">CABINS</span>
+        </a>
+        <a href="gallery.html" class="m-nav-link text-light-on-surface hover:text-light-secondary uppercase tracking-widest py-1.5 transition-colors duration-state-change">
+          <span data-design-text-token="label-md" data-i18n="nav.gallery" class="font-label text-label-md">GALLERY</span>
+        </a>
+        <a href="#top" class="m-nav-link text-light-secondary font-bold uppercase tracking-widest py-1.5 transition-colors duration-state-change">
+          <span data-design-text-token="label-md" data-i18n="nav.voyage" class="font-label text-label-md">VOYAGE</span>
+        </a>
+        <a href="index.html#signal-bridge" class="m-nav-link text-light-on-surface hover:text-light-secondary uppercase tracking-widest py-1.5 transition-colors duration-state-change">
+          <span data-design-text-token="label-md" data-i18n="nav.contact" class="font-label text-label-md">CONTACT</span>
+        </a>
+        <a href="privacy.html" class="m-nav-link text-light-on-surface hover:text-light-secondary uppercase tracking-widest py-1.5 transition-colors duration-state-change border-t border-light-outline-variant/60 pt-3 mt-1">
+          <span data-design-text-token="label-sm" data-i18n="footer.privacy" class="font-label text-label-sm">PRIVACY</span>
+        </a>
+      </nav>
+    </header>
 
-<main class="pt-32">
-    <!-- Hero Section -->
-    <section class="relative w-full min-h-[80vh] flex items-center px-6 md:px-12 mb-32">
-        <div class="max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-            <div class="md:col-span-5 z-10">
-                <span data-i18n="voyage_subtitle" class="font-label text-secondary uppercase tracking-[0.4em] text-[10px] font-bold mb-6 block">The Tyrrhenian Curator</span>
-                <h1 data-i18n="voyage_hero_title" class="text-5xl md:text-7xl lg:text-8xl font-headline font-bold leading-[0.85] text-primary mb-10">
-                    Chart Your <br><i class="italic font-normal">Course</i>
-                </h1>
-                <p data-i18n="voyage_hero_desc" class="text-lg md:text-xl text-on-surface-variant max-w-sm leading-relaxed font-body mb-12">
-                    Beyond the sanctuary of Terracina lies a coast of myth and majesty. From the volcanic peaks of Ponza to the eternal streets of Rome.
-                </p>
-                <div class="flex items-center gap-6">
-                    <div class="h-px w-16 bg-secondary"></div>
-                    <span data-i18n="voyage_scroll" class="font-label text-[10px] uppercase tracking-widest font-bold text-primary">Scroll to explore</span>
-                </div>
-            </div>
-            <div class="md:col-span-7 relative">
-                <div class="aspect-[4/5] md:aspect-[3/4] overflow-hidden rounded-sm editorial-shadow">
-                    <img class="w-full h-full object-cover" fetchpriority="high" src="assets/voyage-map.png" alt="Aerial view of the Tyrrhenian Sea">
-                </div>
-                <div class="absolute -bottom-10 -left-10 bg-primary p-12 hidden lg:block">
-                    <span data-i18n="voyage_base_port" class="block font-label text-white/40 uppercase tracking-widest text-[9px] mb-2">Base Port</span>
-                    <span data-i18n="voyage_base_port_city" class="block font-headline text-3xl text-white italic">Terracina, IT</span>
-                </div>
-            </div>
-        </div>
-    </section>
+    <main class="flex-1 flex flex-col">
 
-    <!-- Content Sections -->
-    <section class="py-32 bg-surface-container-lowest px-6 md:px-12">
-        <div class="max-w-screen-2xl mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-20 items-start">
-                <div class="md:col-span-1 hidden md:block">
-                    <span class="text-vertical font-label text-[10px] uppercase tracking-[0.5em] text-slate-300 font-bold">EST. 1968</span>
-                </div>
-                <div class="md:col-span-6">
-                    <h2 data-i18n="voyage_intro_title" class="text-4xl md:text-6xl font-headline text-primary leading-tight mb-12">
-                        An Essential Guide for the <br><i class="italic font-normal">Modern Voyager</i>
-                    </h2>
-                    <p data-i18n="voyage_intro_desc" class="text-xl text-on-surface-variant leading-relaxed font-body mb-8">
-                        The South of Rome is not just a destination; it's a rhythm. We have curated five distinct directions for your day's escape. Each path offers a different soul.
-                    </p>
-                </div>
-                <div class="md:col-span-5">
-                    <div class="aspect-square bg-surface-container overflow-hidden rounded-sm">
-                        <img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="assets/voyage-terracina.png" alt="Coastal scene">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+      <!-- 1. EDITORIAL SPLIT HERO: CHART YOUR COURSE -->
+      <section id="top" class="py-section-sm lg:py-section-lg bg-light-surface-container-lowest">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
 
-    <!-- Destination 01-05 -->
-    <section class="py-48 px-6 md:px-12 overflow-hidden">
-        <div class="max-w-screen-2xl mx-auto space-y-64">
-            <!-- Rome -->
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-                <div class="md:col-span-7 relative">
-                    <div class="aspect-[16/9] overflow-hidden rounded-sm">
-                        <img class="w-full h-full object-cover" src="assets/voyage-roma.png" alt="Rome">
-                    </div>
-                    <div class="absolute -top-12 -right-12 bg-secondary p-12 hidden lg:block editorial-shadow">
-                        <span class="text-white font-headline text-5xl italic">01</span>
-                    </div>
-                </div>
-                <div class="md:col-span-5 md:pl-12">
-                    <span data-i18n="voyage_rome_tag" class="font-label text-secondary uppercase tracking-widest text-[10px] mb-4 block">1 Hour Away • The Eternal City</span>
-                    <h3 data-i18n="voyage_rome_title" class="text-5xl font-headline text-primary mb-8">Rome</h3>
-                    <p data-i18n="voyage_rome_desc" class="text-on-surface-variant font-body leading-relaxed mb-10"> Imperial history meets haute couture.</p>
-                </div>
-            </div>
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <span data-design-text-token="label-md" data-i18n="voyage.eyebrow" class="font-label text-label-md text-light-secondary uppercase tracking-widest">
+              BASE PORT · TERRACINA &amp; BEYOND
+            </span>
 
-            <!-- Ponza -->
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-                <div class="md:col-span-5 md:order-2 relative">
-                    <div class="aspect-[3/4] overflow-hidden rounded-sm">
-                        <img class="w-full h-full object-cover" src="assets/voyage-ponza.png" alt="Ponza">
-                    </div>
-                    <div class="absolute -bottom-12 -right-12 bg-primary p-12 hidden lg:block editorial-shadow">
-                        <span class="text-white font-headline text-5xl italic">02</span>
-                    </div>
-                </div>
-                <div class="md:col-span-7 md:pr-24 md:order-1">
-                    <span data-i18n="voyage_ponza_tag" class="font-label text-secondary uppercase tracking-widest text-[10px] mb-4 block">Island Escape</span>
-                    <h3 data-i18n="voyage_ponza_title" class="text-5xl md:text-7xl font-headline text-primary mb-8">Ponza</h3>
-                    <p data-i18n="voyage_ponza_desc" class="text-xl text-on-surface-variant font-body leading-relaxed mb-12"> The Roman's best-kept secret.</p>
-                </div>
-            </div>
+            <h1 data-design-text-token="display-lg" data-i18n-html="voyage.heroTitle" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              Chart Your <em class="italic font-normal text-light-secondary">Course.</em>
+            </h1>
 
-            <!-- Capri -->
-            <div class="relative">
-                <div class="grid grid-cols-1 md:grid-cols-12">
-                    <div class="md:col-span-8 relative">
-                        <div class="aspect-video overflow-hidden rounded-sm">
-                            <img class="w-full h-full object-cover" src="assets/voyage-capri.png" alt="Capri">
-                        </div>
-                        <div class="absolute -top-12 -left-12 bg-secondary p-12 hidden lg:block editorial-shadow">
-                            <span class="text-white font-headline text-5xl italic">03</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 md:w-1/2 bg-white p-12 md:p-20 editorial-shadow z-10">
-                    <h3 data-i18n="voyage_capri_title" class="text-5xl font-headline text-primary mb-8">Capri</h3>
-                    <p data-i18n="voyage_capri_desc" class="text-on-surface-variant font-body">A short hydrofoil ride brings you to glamour.</p>
-                </div>
-            </div>
-
-            <!-- Naples -->
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-                <div class="md:col-span-5 md:order-2 relative">
-                    <div class="aspect-[3/4] overflow-hidden rounded-sm">
-                        <img class="w-full h-full object-cover" src="assets/voyage-pizza.jpg" alt="Naples">
-                    </div>
-                    <div class="absolute -bottom-12 -right-12 bg-primary p-12 hidden lg:block editorial-shadow">
-                        <span class="text-white font-headline text-5xl italic">04</span>
-                    </div>
-                </div>
-                <div class="md:col-span-7 md:pr-24 md:order-1">
-                    <span data-i18n="voyage_naples_tag" class="font-label text-secondary uppercase tracking-widest text-[10px] mb-4 block">Chaos & Beauty</span>
-                    <h3 data-i18n="voyage_naples_title" class="text-5xl md:text-7xl font-headline text-primary mb-8">Naples</h3>
-                    <p data-i18n="voyage_naples_desc" class="text-xl text-on-surface-variant font-body leading-relaxed mb-12"> The soul of the Mediterranean, just a train ride away.</p>
-                </div>
-            </div>
-
-            <!-- Pompeii -->
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-                <div class="md:col-span-7 relative">
-                    <div class="aspect-[16/9] overflow-hidden rounded-sm">
-                        <img class="w-full h-full object-cover" src="assets/voyage-pompeii.jpg" alt="Pompeii">
-                    </div>
-                    <div class="absolute -top-12 -right-12 bg-secondary p-12 hidden lg:block editorial-shadow">
-                        <span class="text-white font-headline text-5xl italic">05</span>
-                    </div>
-                </div>
-                <div class="md:col-span-5 md:pl-12">
-                    <span data-i18n="voyage_pompeii_tag" class="font-label text-secondary uppercase tracking-widest text-[10px] mb-4 block">Frozen in Time</span>
-                    <h3 data-i18n="voyage_pompeii_title" class="text-5xl font-headline text-primary mb-8">Pompeii</h3>
-                    <p data-i18n="voyage_pompeii_desc" class="text-on-surface-variant font-body leading-relaxed mb-10">Walk through the echoes of the Roman Empire.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Curator's Log Section -->
-    <section class="py-32 bg-primary text-white px-6 md:px-12">
-        <div class="max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-20 items-center">
-            <div class="lg:col-span-4">
-                <h2 data-i18n="voyage_curator_log" class="text-5xl font-headline leading-tight mb-12">The <br><i class="italic font-normal">Curator’s Log</i></h2>
-                <div class="space-y-8">
-                    <div class="border-l-2 border-secondary pl-8">
-                        <p data-i18n="voyage_curator_quote" class="text-xl italic font-headline leading-relaxed text-slate-200">
-                            "A true voyage is not just about the destination, but the ritual of arrival. In the Tyrrhenian, we measure time by the sun's angle on the water."
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-10">
-                <div class="space-y-6">
-                    <span class="text-6xl font-headline text-secondary/30 block">01</span>
-                    <h3 data-i18n="voyage_tip1_title" class="font-label font-bold uppercase tracking-widest text-xs text-secondary">The Early Hydrofoil</h3>
-                    <p data-i18n="voyage_tip1_desc" class="text-slate-300 leading-relaxed font-body">When visiting Ponza or Capri, the first ferry out is essential.</p>
-                </div>
-                <div class="space-y-6">
-                    <span class="text-6xl font-headline text-secondary/30 block">02</span>
-                    <h3 data-i18n="voyage_tip2_title" class="font-label font-bold uppercase tracking-widest text-xs text-secondary">Train vs. Private Driver</h3>
-                    <p data-i18n="voyage_tip2_desc" class="text-slate-300 leading-relaxed font-body">Rome is exactly 60 minutes via the fast train from Monte San Biagio.</p>
-                </div>
-                <div class="space-y-6">
-                    <span class="text-6xl font-headline text-secondary/30 block">03</span>
-                    <h3 data-i18n="voyage_tip3_title" class="font-label font-bold uppercase tracking-widest text-xs text-secondary">Sartorial Guidance</h3>
-                    <p data-i18n="voyage_tip3_desc" class="text-slate-300 leading-relaxed font-body">Linen is your ally. Keep it light, neutral, and effortlessly chic.</p>
-                </div>
-                <div class="space-y-6">
-                    <span class="text-6xl font-headline text-secondary/30 block">04</span>
-                    <h3 data-i18n="voyage_tip4_title" class="font-label font-bold uppercase tracking-widest text-xs text-secondary">The Golden Hour Rule</h3>
-                    <p data-i18n="voyage_tip4_desc" class="text-slate-300 leading-relaxed font-body">Watching the sun dip behind the Temple of Jupiter Anxur is the ultimate 'welcome home'.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Signal the Bridge Form -->
-    <section class="py-48 bg-surface px-6 md:px-12">
-        <div class="max-w-screen-2xl mx-auto">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-24 items-center">
-                <div class="lg:col-span-5">
-                    <h2 data-i18n="voyage_signal_title" class="text-6xl md:text-8xl font-headline mb-10 text-primary leading-tight">Signal the <br><i class="italic font-normal">Bridge</i></h2>
-                    <p data-i18n="voyage_signal_desc" class="text-2xl text-on-surface-variant mb-16 leading-relaxed max-w-lg">Whether you're planning a summer escape or a coastal event, our crew is ready to assist your voyage.</p>
-                    <div class="space-y-10">
-                        <div class="flex items-center gap-8">
-                            <span class="material-symbols-outlined text-secondary text-4xl">call</span>
-                            <a class="text-3xl font-headline text-primary hover:text-secondary" href="tel:+390773733660">+39 0773 733660</a>
-                        </div>
-                        <div class="flex items-center gap-8">
-                            <span class="material-symbols-outlined text-secondary text-4xl">mail</span>
-                            <a class="text-3xl font-headline text-primary hover:text-secondary" href="mailto:info@poseidonterracina.com">info@poseidonterracina.com</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="lg:col-span-7 bg-primary p-16 md:p-24 rounded-sm text-white editorial-shadow relative overflow-hidden">
-                    <div id="form-success" class="hidden absolute inset-0 bg-primary z-20 flex flex-col items-center justify-center text-center p-12">
-                        <span class="material-symbols-outlined text-secondary text-7xl mb-8">check_circle</span>
-                        <h3 data-i18n="voyage_form_success_title" class="text-4xl font-headline mb-6">Signal Received</h3>
-                        <button data-i18n="voyage_form_success_btn" onclick="document.getElementById('form-success').classList.add('hidden')" class="mt-12 text-xs uppercase tracking-widest font-bold text-secondary">Send another</button>
-                    </div>
-                    <form id="contact-form" action="https://formspree.io/f/info@poseidonterracina.com" method="POST" class="space-y-12">
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                            <input name="first_name" required class="w-full bg-transparent border-b border-white/20 py-4 text-white" type="text" placeholder="First Name" data-i18n-placeholder="voyage_form_fname_placeholder">
-                            <input name="last_name" required class="w-full bg-transparent border-b border-white/20 py-4 text-white" type="text" placeholder="Last Name" data-i18n-placeholder="voyage_form_lname_placeholder">
-                        </div>
-                        <input name="email" required class="w-full bg-transparent border-b border-white/20 py-4 text-white" type="email" placeholder="Email" data-i18n-placeholder="voyage_form_email_placeholder">
-                        <textarea name="message" required class="w-full bg-transparent border-b border-white/20 py-4 text-white min-h-[160px]" placeholder="Message" data-i18n-placeholder="voyage_form_msg_placeholder"></textarea>
-                        <button data-i18n="voyage_form_submit" type="submit" class="w-full bg-secondary text-white py-6 font-bold uppercase tracking-widest">Send Signal</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-</main>
-
-<!-- Footer -->
-<footer class="bg-white w-full py-24 px-6 md:px-12 border-t border-surface-container">
-    <div class="max-w-7xl mx-auto">
-        <!-- Brand Row -->
-        <div class="flex flex-col items-center md:flex-row md:items-center md:justify-start gap-6 mb-20">
-            <div class="flex flex-col items-center gap-2 md:flex-row md:gap-4">
-                <img src="/assets/logo.png" width="80" height="80" class="h-16 md:h-20 w-auto object-contain" alt="Logo" />
-                <span class="font-serif italic text-2xl md:text-4xl text-primary whitespace-nowrap">Hotel Poseidon</span>
-            </div>
-        </div>
-
-        <!-- Main Layout Row -->
-        <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-16 mb-24">
-            <!-- Contact Details -->
-            <div class="space-y-4 text-on-surface-variant font-body text-base md:text-xl text-center md:text-left">
-                <p data-i18n="footer_address" class="flex items-center gap-4 justify-center md:justify-start">
-                    <span class="material-symbols-outlined text-secondary">location_on</span> Via Piemonte, Terracina, Italy
-                </p>
-                <p data-i18n="footer_phone" class="flex items-center gap-4 justify-center md:justify-start">
-                    <span class="material-symbols-outlined text-secondary">call</span> +39 0773733660
-                </p>
-                <p data-i18n="footer_email" class="flex items-center gap-4 justify-center md:justify-start">
-                    <span class="material-symbols-outlined text-secondary">mail</span> info@poseidonterracina.com
-                </p>
-            </div>
-
-            <!-- Navigation & Legal -->
-            <div class="flex flex-col md:flex-row gap-16 md:gap-24 text-center md:text-left">
-                <div class="flex flex-col items-center md:items-start gap-6 w-full">
-                    <h3 data-i18n="footer_nav" class="font-body font-bold text-xs uppercase tracking-[0.3em] text-primary mb-2">Navigation</h3>
-                    <a data-i18n="nav_ship" class="font-body text-xs uppercase tracking-widest text-slate-600 hover:text-secondary transition-colors" href="/">The Ship</a>
-                    <a data-i18n="nav_cabins" class="font-body text-xs uppercase tracking-widest text-slate-600 hover:text-secondary transition-colors" href="cabins.html">Cabins</a>
-                    <a data-i18n="nav_life" class="font-body text-xs uppercase tracking-widest text-slate-600 hover:text-secondary transition-colors" href="life.html">Terracina Life</a>
-                    <a data-i18n="nav_voyage" class="font-body text-xs uppercase tracking-widest text-secondary font-bold" href="voyage.html">Voyage</a>
-
-                    <div class="flex justify-center md:justify-start gap-6 pt-6 border-t border-slate-100 lg:hidden w-full">
-                        <a aria-label="English" class="lang-link text-secondary text-sm font-bold" href="#" data-lang="en">EN</a>
-                        <a aria-label="Italian" class="lang-link text-slate-600 text-sm font-bold" href="#" data-lang="it">IT</a>
-                        <a aria-label="Swedish" class="lang-link text-slate-600 text-sm font-bold" href="#" data-lang="se">SE</a>
-                    </div>
-                </div>
-                
-                <div class="flex flex-col items-center md:items-start gap-6">
-                    <h3 data-i18n="footer_legal" class="font-body font-bold text-xs uppercase tracking-[0.3em] text-primary mb-2">Legal</h3>
-                    <a data-i18n="footer_privacy" class="font-body text-xs uppercase tracking-widest text-slate-600 hover:text-secondary transition-colors" href="privacy.html">Privacy</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Copyright & Socials Row -->
-        <div class="flex flex-col md:flex-row justify-between items-center pt-12 border-t border-surface-container-low gap-8">
-            <p data-i18n="footer_copyright" class="font-body text-[9px] uppercase tracking-[0.3em] text-slate-600 text-center md:text-left">
-                © 2026 HOTEL POSEIDON TERRACINA. TYRRHENIAN CURATOR.
+            <p data-design-text-token="body-lg" data-i18n="voyage.heroLead" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-md">
+              From the cliffside sanctuary of Jupiter Anxur on our doorstep to the volcanic coves of Ponza and the eternal streets of Rome and Naples.
             </p>
-            <div class="flex gap-6">
-                <a aria-label="Instagram" class="text-primary hover:text-secondary transition-colors" href="https://www.instagram.com/hotelposeidonterracina/" target="_blank" rel="noopener noreferrer">
-                    <svg class="w-6 h-6 md:w-5 md:h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259 0 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
-                </a>
-                <a aria-label="Facebook" class="text-primary hover:text-secondary transition-colors" href="https://www.facebook.com/hotelposeidonterracina/" target="_blank" rel="noopener noreferrer">
-                    <svg class="w-6 h-6 md:w-5 md:h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
-                </a>
+
+            <div class="flex flex-wrap items-center gap-6 pt-2">
+              <a href="#stops" class="inline-flex items-center gap-3 text-light-primary hover:text-light-secondary transition-colors duration-state-change group">
+                <span class="w-8 h-px bg-light-secondary group-hover:w-12 transition-all duration-state-change"></span>
+                <span data-design-text-token="label-md" data-i18n="voyage.exploreRoute" class="font-label text-label-md uppercase tracking-widest">EXPLORE THE ROUTE</span>
+              </a>
+
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">
+                41°17&#39;N 13°14&#39;E
+              </span>
             </div>
+          </div>
+
+          <div class="lg:col-span-7 relative md:pl-8">
+            <img src="assets/site/voyage-hero-cove.jpg" alt="Sunlit Tyrrhenian turquoise cove with a wooden coastal cruiser off rocky Italian cliffs" class="w-full h-[500px] lg:h-[600px] object-cover object-center rounded-sm" loading="lazy">
+
+            <div class="mt-4 md:mt-0 md:absolute md:bottom-8 md:left-0 bg-light-primary text-light-on-primary px-7 py-5 rounded-sm shadow-xl min-w-[230px]">
+              <span data-design-text-token="label-sm" data-i18n="voyage.baseBadge" class="font-label text-label-sm text-dark-tertiary uppercase tracking-widest block">
+                BASE PORT · 50M TO SEA
+              </span>
+              <span data-design-text-token="headline-md" data-i18n="voyage.baseCity" class="font-headline italic text-headline-md text-light-on-primary mt-1 block">
+                Terracina, Italy
+              </span>
+            </div>
+          </div>
+
         </div>
-    </div>
-</footer>
+      </section>
 
-<script src="src/i18n.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
+      <!-- 2. EDITORIAL STOPS (MERGED TERRACINA + TYRRHENIAN DESTINATIONS, CONSISTENT 01–05 GRID) -->
+      <section id="stops" class="py-section-lg bg-light-surface border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-24 lg:gap-32">
 
-            // --- 2. MOBILE MENU LOGIC ---
-            const menuToggle = document.getElementById('menu-toggle');
-            const menuClose = document.getElementById('menu-close');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const body = document.body;
+          <!-- 01: TERRACINA, PROMENADE & JUPITER ANXUR -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <div class="lg:col-span-7 relative pt-6 pr-6 flex flex-col gap-3">
+              <img src="assets/site/photo-08.jpg" alt="Terracina&#39;s palm-lined Lungomare Circe promenade, bike path, and sandy beach at sunset looking toward Monte Circeo" class="w-full h-[260px] lg:h-[300px] object-cover rounded-sm" loading="lazy">
+              <div class="grid grid-cols-2 gap-3">
+                <img src="assets/site/voyage-duomo-real.jpg" alt="Golden-hour view of Terracina&#39;s historic Old Town piazza, Romanesque cathedral, and outdoor dining" class="w-full h-[170px] lg:h-[200px] object-cover rounded-sm" loading="lazy">
+                <img src="assets/site/voyage-jupiter-real.jpg" alt="Golden-hour limestone arches of the Temple of Jupiter Anxur overlooking the Tyrrhenian Sea and Monte Circeo" class="w-full h-[170px] lg:h-[200px] object-cover rounded-sm" loading="lazy">
+              </div>
+              <div class="absolute top-0 right-0 w-20 h-20 bg-light-secondary text-light-on-secondary flex items-center justify-center rounded-sm shadow-md">
+                <span data-design-text-token="headline-md" class="font-headline italic text-headline-md tabular-nums">01</span>
+              </div>
+            </div>
 
-            if (menuToggle && mobileMenu) {
-                menuToggle.addEventListener('click', () => {
-                    mobileMenu.classList.remove('translate-x-full', 'pointer-events-none');
-                    mobileMenu.classList.add('pointer-events-auto');
-                    body.style.overflow = 'hidden';
-                });
+            <div class="lg:col-span-5 flex flex-col gap-5">
+              <span data-design-text-token="label-sm" data-i18n="stop1.eyebrow" class="font-label text-label-sm text-light-secondary uppercase tracking-widest tabular-nums">
+                ON YOUR DOORSTEP · 50M TO PROMENADE
+              </span>
+              <h2 data-design-text-token="display-md" data-i18n="stop1.title" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+                Terracina: Promenade, Old Town &amp; Jupiter Anxur
+              </h2>
+              <p data-design-text-token="body-lg" data-i18n="stop1.desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Step 50 meters from Hotel Poseidon onto Terracina&#39;s palm-lined beach promenade (Lungomare Circe)—made for morning walks, cycling on our hotel bikes, gelaterias, and seaside dining—before wandering the historic Old Town&#39;s Roman piazza and driving ten minutes up to the Temple of Jupiter Anxur.
+              </p>
+              <div class="pt-4 border-t border-light-outline-variant grid grid-cols-2 gap-6">
+                <div class="flex flex-col gap-1">
+                  <span data-design-text-token="label-sm" data-i18n="stop1.feat1Title" class="font-label text-label-sm text-light-primary uppercase tracking-wider">BEACH PROMENADE</span>
+                  <span data-design-text-token="body-sm" data-i18n="stop1.feat1Desc" class="font-body text-body-sm text-light-on-surface-variant">Palms, bike path &amp; seaside dining</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <span data-design-text-token="label-sm" data-i18n="stop1.feat2Title" class="font-label text-label-sm text-light-primary uppercase tracking-wider">OLD TOWN &amp; TEMPLE</span>
+                  <span data-design-text-token="body-sm" data-i18n="stop1.feat2Desc" class="font-body text-body-sm text-light-on-surface-variant">Historic piazza &amp; sunset views</span>
+                </div>
+              </div>
+            </div>
+          </article>
 
-                const closeMenu = () => {
-                    mobileMenu.classList.add('translate-x-full', 'pointer-events-none');
-                    mobileMenu.classList.remove('pointer-events-auto');
-                    body.style.overflow = '';
-                };
+          <!-- 02: SAN FELICE CIRCEO, SABAUDIA & SPERLONGA -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <div class="lg:col-span-5 order-2 lg:order-1 flex flex-col gap-5">
+              <span data-design-text-token="label-sm" data-i18n="stop2.eyebrow" class="font-label text-label-sm text-light-secondary uppercase tracking-widest tabular-nums">
+                COASTAL NEIGHBORS · 15–25 MIN DRIVE
+              </span>
+              <h2 data-design-text-token="display-md" data-i18n="stop2.title" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+                San Felice Circeo, Sabaudia &amp; Sperlonga
+              </h2>
+              <p data-design-text-token="body-lg" data-i18n="stop2.desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Just 15–25 minutes along the coast sit three Riviera gems: San Felice Circeo&#39;s dramatic promontory and cliffside village, Sabaudia&#39;s wild golden dunes, and Sperlonga&#39;s whitewashed alleys above the sea.
+              </p>
+            </div>
 
-                if (menuClose) menuClose.addEventListener('click', closeMenu);
-                mobileMenu.querySelectorAll('a').forEach(link => {
-                    link.addEventListener('click', closeMenu);
-                });
-            }
+            <div class="lg:col-span-7 order-1 lg:order-2 relative pb-6 pr-6 lg:pl-8">
+              <img src="assets/site/voyage-circeo-coast.jpg" alt="Golden-hour view along Terracina&#39;s palm-lined beach promenade looking toward Monte Circeo and San Felice Circeo" class="w-full h-[460px] lg:h-[540px] object-cover rounded-sm" loading="lazy">
+              <div class="absolute bottom-0 right-0 w-20 h-20 bg-light-primary text-light-on-primary flex items-center justify-center rounded-sm shadow-md">
+                <span data-design-text-token="headline-md" class="font-headline italic text-headline-md tabular-nums">02</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03: PONZA & THE PONTINE ISLANDS -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <div class="lg:col-span-7 relative pt-6 pr-6">
+              <div class="flex flex-col gap-3">
+                  <img src="assets/site/voyage-ponza-harbor.jpg" alt="Colorful pastel pink, yellow, and blue harbor houses rising above boats in Ponza, Italy" class="w-full h-[220px] lg:h-[250px] object-cover object-center rounded-sm" loading="lazy">
+                  <img src="assets/site/voyage-ponza-real.jpg" alt="Crystal-clear turquoise water and white volcanic sea caves on Ponza Island" class="w-full h-[200px] lg:h-[225px] object-cover object-center rounded-sm" loading="lazy">
+                </div>
+              <div class="absolute top-0 right-0 w-20 h-20 bg-light-secondary text-light-on-secondary flex items-center justify-center rounded-sm shadow-md">
+                <span data-design-text-token="headline-md" class="font-headline italic text-headline-md tabular-nums">03</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col gap-5">
+              <span data-design-text-token="label-sm" data-i18n="stop3.eyebrow" class="font-label text-label-sm text-light-secondary uppercase tracking-widest tabular-nums">
+                TERRACINA HARBOR · 60 MIN FERRY
+              </span>
+              <h2 data-design-text-token="display-md" data-i18n="stop3.title" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+                Ponza
+              </h2>
+              <p data-design-text-token="body-lg" data-i18n="stop3.desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Rome&#39;s favorite island escape. Board a morning ferry from Terracina harbor just minutes from the hotel for pastel cliffside houses and turquoise sea grottos—and return the same evening for a swim or aperitivo by the pool.
+              </p>
+            </div>
+          </article>
+
+          <!-- 04: ROME -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <div class="lg:col-span-5 order-2 lg:order-1 flex flex-col gap-5">
+              <span data-design-text-token="label-sm" data-i18n="stop4.eyebrow" class="font-label text-label-sm text-light-secondary uppercase tracking-widest tabular-nums">
+                MONTE SAN BIAGIO RAIL · 60 MIN
+              </span>
+              <h2 data-design-text-token="display-md" data-i18n="stop4.title" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+                Rome
+              </h2>
+              <p data-design-text-token="body-lg" data-i18n="stop4.desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Imperial history meets neighborhood espresso bars. Direct trains from nearby Monte San Biagio–Terracina Mare bring you straight into Roma Termini in about an hour—ideal for a day in the city before returning to the sea.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 order-1 lg:order-2 relative pb-6 pr-6 lg:pl-8">
+              <img src="assets/site/photo-24.jpg" alt="View through an ancient Roman stone archway onto classical columns and domes in morning sunlight" class="w-full h-[460px] lg:h-[540px] object-cover rounded-sm" loading="lazy">
+              <div class="absolute bottom-0 right-0 w-20 h-20 bg-light-primary text-light-on-primary flex items-center justify-center rounded-sm shadow-md">
+                <span data-design-text-token="headline-md" class="font-headline italic text-headline-md tabular-nums">04</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05: NAPLES -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <div class="lg:col-span-7 relative pt-6 pr-6">
+              <img src="assets/site/voyage-naples-pizza.jpg" alt="Wood-fired Neapolitan Margherita pizza beside a glowing brick pizza oven" class="w-full h-[360px] lg:h-[440px] object-cover rounded-sm" loading="lazy">
+              <div class="absolute top-0 right-0 w-20 h-20 bg-light-secondary text-light-on-secondary flex items-center justify-center rounded-sm shadow-md">
+                <span data-design-text-token="headline-md" class="font-headline italic text-headline-md tabular-nums">05</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col gap-5">
+              <span data-design-text-token="label-sm" data-i18n="stop5.eyebrow" class="font-label text-label-sm text-light-secondary uppercase tracking-widest tabular-nums">
+                HIGHWAY &amp; RAIL · 90 MIN
+              </span>
+              <h2 data-design-text-token="display-md" data-i18n="stop5.title" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+                Naples
+              </h2>
+              <p data-design-text-token="body-lg" data-i18n="stop5.desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                A city of raw energy and baroque beauty. From historic wood-fired pizzerias to the National Archaeological Museum and waterfront ferries toward Capri, Naples rewards every turn.
+              </p>
+            </div>
+          </article>
+
+          <!-- 06: POMPEII & SOUTH COAST DAY TRIPS -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <div class="lg:col-span-5 order-2 lg:order-1 flex flex-col gap-5">
+              <span data-design-text-token="label-sm" data-i18n="stop6.eyebrow" class="font-label text-label-sm text-light-secondary uppercase tracking-widest tabular-nums">
+                SOUTH COAST EXCURSION · ~2 HRS DRIVE
+              </span>
+              <h2 data-design-text-token="display-md" data-i18n="stop6.title" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+                Pompeii &amp; Vesuvius
+              </h2>
+              <p data-design-text-token="body-lg" data-i18n="stop6.desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Walk the ancient Roman streets of Pompeii preserved beneath Mount Vesuvius—an unforgettable southern day trip easily reached down the coast.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 order-1 lg:order-2 relative pb-6 pr-6 lg:pl-8">
+              <img src="assets/site/voyage-pompeii-real.jpg" alt="Ancient Pompeii travertine columns and Roman streets with Mount Vesuvius in the distance" class="w-full h-[460px] lg:h-[540px] object-cover rounded-sm" loading="lazy">
+              <div class="absolute bottom-0 right-0 w-20 h-20 bg-light-primary text-light-on-primary flex items-center justify-center rounded-sm shadow-md">
+                <span data-design-text-token="headline-md" class="font-headline italic text-headline-md tabular-nums">06</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3. HIGH-CONTRAST NAVIGATOR'S LOG (DARK NAVY INTERLUDE) -->
+      <section aria-label="The Navigator&#39;s Log" class="py-section-lg bg-light-primary text-light-on-primary">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+
+          <div class="lg:col-span-4 flex flex-col gap-6">
+            <h2 data-design-text-token="display-md" data-i18n-html="log.title" class="font-headline text-display-md-mobile md:text-display-md text-light-on-primary text-balance">
+              The <em class="italic font-normal block">Navigator&#39;s Log</em>
+            </h2>
+
+            <blockquote class="pl-5 border-l-2 border-dark-tertiary">
+              <p data-design-text-token="body-lg" data-i18n="log.quote" class="font-headline italic text-headline-sm text-light-surface text-pretty">
+                &#34;From Hotel Poseidon, a morning ferry puts you on Ponza by ten—and a direct train lands you in central Rome for lunch.&#34;
+              </p>
+            </blockquote>
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-10">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-tertiary tabular-nums">01</span>
+              <h3 data-design-text-token="label-md" data-i18n="log.item1Title" class="font-label text-label-md text-light-tertiary-container uppercase tracking-widest">
+                MORNING FERRIES TO PONZA
+              </h3>
+              <p data-design-text-token="body-md" data-i18n="log.item1Desc" class="font-body text-body-md text-light-surface/90 text-pretty">
+                Catch the early crossing from Terracina harbor—five minutes from Hotel Poseidon—to reach Ponza&#39;s coves before midday crowds arrive.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-tertiary tabular-nums">02</span>
+              <h3 data-design-text-token="label-md" data-i18n="log.item2Title" class="font-label text-label-md text-light-tertiary-container uppercase tracking-widest">
+                RAIL TO ROME &amp; NAPLES
+              </h3>
+              <p data-design-text-token="body-md" data-i18n="log.item2Desc" class="font-body text-body-md text-light-surface/90 text-pretty">
+                Frequent trains link Monte San Biagio–Terracina Mare to Roma Termini in ~60 minutes and Napoli Centrale in ~90 minutes.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-tertiary tabular-nums">03</span>
+              <h3 data-design-text-token="label-md" data-i18n="log.item3Title" class="font-label text-label-md text-light-tertiary-container uppercase tracking-widest">
+                NEARBY SPERLONGA &amp; SABAUDIA
+              </h3>
+              <p data-design-text-token="body-md" data-i18n="log.item3Desc" class="font-body text-body-md text-light-surface/90 text-pretty">
+                Just 15–25 minutes along the coast sit Sabaudia&#39;s coastal dunes and whitewashed Sperlonga&#39;s cliffside alleys.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-tertiary tabular-nums">04</span>
+              <h3 data-design-text-token="label-md" data-i18n="log.item4Title" class="font-label text-label-md text-light-tertiary-container uppercase tracking-widest">
+                THE GOLDEN HOUR RULE
+              </h3>
+              <p data-design-text-token="body-md" data-i18n="log.item4Desc" class="font-body text-body-md text-light-surface/90 text-pretty">
+                Watch sunset from the Temple of Jupiter Anxur, then return to Hotel Poseidon for an evening spritz beside the illuminated pool.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- STRUCTURED EDITORIAL FOOTER (MATCHING FLAGSHIP SHELL) -->
+    <footer class="bg-light-surface border-t border-light-outline-variant pt-16 pb-10">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col">
+
+        <div class="flex items-center gap-3 mb-10">
+          <img src="assets/site/logo.svg" alt="Hotel Poseidon Compass Rose" width="44" height="44" class="w-10 h-10 lg:w-11 lg:h-11 object-contain shrink-0">
+          <span data-design-text-token="headline-md" class="font-headline italic text-headline-md text-light-on-surface">Hotel Poseidon</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-light-outline-variant">
+          <div class="md:col-span-7 flex flex-col gap-4">
+            <div class="flex items-center gap-3.5">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-lg" data-i18n="footer.address" class="font-body text-body-lg text-light-on-surface-variant">Via Piemonte, Terracina, Italy</span>
+            </div>
+            <a href="tel:+390773733660" class="flex items-center gap-3.5 text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">call</span>
+              <span data-design-text-token="body-lg" class="font-body text-body-lg tabular-nums">+39 0773733660</span>
+            </a>
+            <a href="mailto:info@poseidonterracina.com" class="flex items-center gap-3.5 text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">mail</span>
+              <span data-design-text-token="body-lg" class="font-body text-body-lg">info@poseidonterracina.com</span>
+            </a>
+          </div>
+
+          <div class="md:col-span-5 grid grid-cols-2 gap-8">
+            <div class="flex flex-col gap-3">
+              <span data-design-text-token="label-sm" data-i18n="footer.navHeading" class="font-label text-label-sm font-bold text-light-primary uppercase tracking-widest mb-1">NAVIGATION</span>
+              <a href="index.html#the-ship" class="text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm" data-i18n="nav.ship" class="font-label text-label-sm uppercase tracking-wider">THE SHIP</span>
+              </a>
+              <a href="index.html#cabins" class="text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm" data-i18n="nav.cabins" class="font-label text-label-sm uppercase tracking-wider">CABINS</span>
+              </a>
+              <a href="gallery.html" class="text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm" data-i18n="nav.gallery" class="font-label text-label-sm uppercase tracking-wider">GALLERY</span>
+              </a>
+              <a href="#top" class="text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm" data-i18n="nav.voyage" class="font-label text-label-sm uppercase tracking-wider">VOYAGE</span>
+              </a>
+              <a href="index.html#signal-bridge" class="text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm" data-i18n="nav.contact" class="font-label text-label-sm uppercase tracking-wider">CONTACT</span>
+              </a>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <span data-design-text-token="label-sm" data-i18n="footer.legalHeading" class="font-label text-label-sm font-bold text-light-primary uppercase tracking-widest mb-1">LEGAL</span>
+              <a href="privacy.html" class="text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm" data-i18n="footer.privacy" class="font-label text-label-sm uppercase tracking-wider">PRIVACY</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-outline uppercase tracking-widest tabular-nums">SO.GE.A.T. SRL · P.IVA / C.F. 01950970598 · CIN: IT059032A1I3P29EBF</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-outline uppercase tracking-widest">© 2027 HOTEL POSEIDON TERRACINA.</span>
+          </div>
+          <div class="flex items-center gap-4 text-light-on-surface">
+            <a href="https://www.instagram.com/hotelposeidonterracina/" target="_blank" rel="noopener noreferrer" aria-label="Hotel Poseidon on Instagram" class="hover:text-light-secondary transition-colors duration-state-change">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="https://www.facebook.com/hotelposeidonterracina/" target="_blank" rel="noopener noreferrer" aria-label="Hotel Poseidon on Facebook" class="hover:text-light-secondary transition-colors duration-state-change">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const I18N = {
+        en: {
+          'nav.ship': 'THE SHIP',
+          'nav.cabins': 'CABINS',
+          'nav.gallery': 'GALLERY',
+          'nav.voyage': 'VOYAGE',
+          'nav.contact': 'CONTACT',
+          'cta.bookDirect': 'BOOK DIRECT',
+          'voyage.eyebrow': 'BASE PORT · TERRACINA & BEYOND',
+          'voyage.heroTitle': 'Chart Your <em class="italic font-normal text-light-secondary">Course.</em>',
+          'voyage.heroLead': 'From the cliffside sanctuary of Jupiter Anxur on our doorstep to the volcanic coves of Ponza and the eternal streets of Rome and Naples.',
+          'voyage.exploreRoute': 'EXPLORE THE ROUTE',
+          'voyage.baseBadge': 'BASE PORT · 50M TO SEA',
+          'voyage.baseCity': 'Terracina, Italy',
+          'stop1.eyebrow': 'ON YOUR DOORSTEP · 50M TO PROMENADE',
+          'stop1.title': 'Terracina: Promenade, Old Town & Jupiter Anxur',
+          'stop1.desc': "Step 50 meters from Hotel Poseidon onto Terracina's palm-lined beach promenade (Lungomare Circe)—made for morning walks, cycling on our hotel bikes, gelaterias, and seaside dining—before wandering the historic Old Town's Roman piazza and driving ten minutes up to the Temple of Jupiter Anxur.",
+          'stop1.feat1Title': 'BEACH PROMENADE',
+          'stop1.feat1Desc': 'Palms, bike path & seaside dining',
+          'stop1.feat2Title': 'OLD TOWN & TEMPLE',
+          'stop1.feat2Desc': 'Historic piazza & sunset views',
+          'stop2.eyebrow': 'COASTAL NEIGHBORS · 15–25 MIN DRIVE',
+          'stop2.title': 'San Felice Circeo, Sabaudia & Sperlonga',
+          'stop2.desc': "Just 15–25 minutes along the coast sit three Riviera gems: San Felice Circeo's dramatic promontory and cliffside village, Sabaudia's wild golden dunes, and Sperlonga's whitewashed alleys above the sea.",
+          'stop3.eyebrow': 'TERRACINA HARBOR · 60 MIN FERRY',
+          'stop3.title': 'Ponza',
+          'stop3.desc': "Rome's favorite island escape. Board a morning ferry from Terracina harbor just minutes from the hotel for pastel cliffside houses and turquoise sea grottos—and return the same evening for a swim or aperitivo by the pool.",
+          'stop4.eyebrow': 'MONTE SAN BIAGIO RAIL · 60 MIN',
+          'stop4.title': 'Rome',
+          'stop4.desc': 'Imperial history meets neighborhood espresso bars. Direct trains from nearby Monte San Biagio–Terracina Mare bring you straight into Roma Termini in about an hour—ideal for a day in the city before returning to the sea.',
+          'stop5.eyebrow': 'HIGHWAY & RAIL · 90 MIN',
+          'stop5.title': 'Naples',
+          'stop5.desc': 'A city of raw energy and baroque beauty. From historic wood-fired pizzerias to the National Archaeological Museum and waterfront ferries toward Capri, Naples rewards every turn.',
+          'stop6.eyebrow': 'SOUTH COAST EXCURSION · ~2 HRS DRIVE',
+          'stop6.title': 'Pompeii & Vesuvius',
+          'stop6.desc': 'Walk the ancient Roman streets of Pompeii preserved beneath Mount Vesuvius—an unforgettable southern day trip easily reached down the coast.',
+          'log.title': 'The <em class="italic font-normal block">Navigator\'s Log</em>',
+          'log.quote': '"From Hotel Poseidon, a morning ferry puts you on Ponza by ten—and a direct train lands you in central Rome for lunch."',
+          'log.item1Title': 'MORNING FERRIES TO PONZA',
+          'log.item1Desc': "Catch the early crossing from Terracina harbor—five minutes from Hotel Poseidon—to reach Ponza's coves before midday crowds arrive.",
+          'log.item2Title': 'RAIL TO ROME & NAPLES',
+          'log.item2Desc': 'Frequent trains link Monte San Biagio–Terracina Mare to Roma Termini in ~60 minutes and Napoli Centrale in ~90 minutes.',
+          'log.item3Title': 'NEARBY SPERLONGA & SABAUDIA',
+          'log.item3Desc': "Just 15–25 minutes along the coast sit Sabaudia's coastal dunes and whitewashed Sperlonga's cliffside alleys.",
+          'log.item4Title': 'THE GOLDEN HOUR RULE',
+          'log.item4Desc': 'Watch sunset from the Temple of Jupiter Anxur, then return to Hotel Poseidon for an evening spritz beside the illuminated pool.',
+          'footer.address': 'Via Piemonte, Terracina, Italy',
+          'footer.navHeading': 'NAVIGATION',
+          'footer.legalHeading': 'LEGAL',
+          'footer.privacy': 'PRIVACY'
+        },
+        it: {
+          'nav.ship': 'LA NAVE',
+          'nav.cabins': 'CABINE',
+          'nav.gallery': 'GALLERIA',
+          'nav.voyage': 'DINTORNI',
+          'nav.contact': 'CONTATTI',
+          'cta.bookDirect': 'PRENOTA ORA',
+          'voyage.eyebrow': 'PORTO DI PARTENZA · TERRACINA & DINTORNI',
+          'voyage.heroTitle': 'Traccia la Tua <em class="italic font-normal text-light-secondary">Rotta.</em>',
+          'voyage.heroLead': 'Dal santuario sul mare di Giove Anxur alle calette vulcaniche di Ponza, fino alle strade eterne di Roma e Napoli.',
+          'voyage.exploreRoute': 'ESPLORA LA ROTTA',
+          'voyage.baseBadge': 'PORTO BASE · 50M DAL MARE',
+          'voyage.baseCity': 'Terracina, Italia',
+          'stop1.eyebrow': 'A DUE PASSI · 50M DAL LUNGOMARE',
+          'stop1.title': 'Terracina: Lungomare, Terracina Alta & Giove Anxur',
+          'stop1.desc': "Esci dall’Hotel Poseidon e dopo 50 metri sei sul lungomare di Terracina tra le palme (Lungomare Circe)—perfetto per passeggiate al mattino, giri con le nostre biciclette, gelaterie e ristoranti vista mare—prima di passeggiare nel centro storico di Terracina Alta e salire in dieci minuti al Tempio di Giove Anxur.",
+          'stop1.feat1Title': 'LUNGOMARE & PALME',
+          'stop1.feat1Desc': 'Passeggiata, pista ciclabile e ristoranti',
+          'stop1.feat2Title': 'TERRACINA ALTA & TEMPIO',
+          'stop1.feat2Desc': 'Centro storico e vista al tramonto',
+          'stop2.eyebrow': 'RIVIERA VICINA · 15–25 MIN IN AUTO',
+          'stop2.title': 'San Felice Circeo, Sabaudia & Sperlonga',
+          'stop2.desc': 'A soli 15–25 minuti lungo la litoranea ti attendono tre perle della Riviera: il promontorio e borgo arroccato di San Felice Circeo, le dune dorate di Sabaudia e i vicoli bianchi sul mare di Sperlonga.',
+          'stop3.eyebrow': 'PORTO DI TERRACINA · 60 MIN DI ALISCAFO',
+          'stop3.title': 'Ponza',
+          'stop3.desc': 'La fuga isolana più amata da Roma. Imbarcati al mattino dal porto di Terracina, a pochi minuti dall’hotel, tra case pastello e grotte turchesi—e rientra in serata per un tuffo o un aperitivo a bordo piscina.',
+          'stop4.eyebrow': 'TRENO DA MONTE SAN BIAGIO · 60 MIN',
+          'stop4.title': 'Roma',
+          'stop4.desc': 'Storia imperiale ed espresso sotto casa. I treni diretti dalla vicina stazione di Monte San Biagio–Terracina Mare ti portano a Roma Termini in circa un’ora, perfetti per una giornata nella Capitale prima di tornare al mare.',
+          'stop5.eyebrow': 'AUTOSTRADA & TRENO · 90 MIN',
+          'stop5.title': 'Napoli',
+          'stop5.desc': 'Energia pura e bellezza barocca. Dalle storiche pizzerie con forno a legna al Museo Archeologico Nazionale fino agli imbarchi verso Capri, Napoli sorprende a ogni angolo.',
+          'stop6.eyebrow': 'ESCURSIONE A SUD · ~2 ORE IN AUTO',
+          'stop6.title': 'Pompei & Vesuvio',
+          'stop6.desc': 'Cammina tra le antiche strade romane di Pompei custodite ai piedi del Vesuvio: un’indimenticabile gita in giornata lungo la costa verso sud.',
+          'log.title': 'Il Diario di <em class="italic font-normal block">Navigazione</em>',
+          'log.quote': '«Dall’Hotel Poseidon, un traghetto del mattino ti porta a Ponza alle dieci—e un treno diretto ti fa pranzare nel cuore di Roma.»',
+          'log.item1Title': 'TRAGHETTI MATTUTINI PER PONZA',
+          'log.item1Desc': 'Sali sulla prima corsa dal porto di Terracina—a cinque minuti dall’Hotel Poseidon—per scoprire le cale di Ponza prima dell’ora di punta.',
+          'log.item2Title': 'TRENI PER ROMA & NAPOLI',
+          'log.item2Desc': 'Collegamenti frequenti da Monte San Biagio–Terracina Mare portano a Roma Termini in ~60 minuti e a Napoli Centrale in ~90 minuti.',
+          'log.item3Title': 'SPERLONGA & SABAUDIA VICINE',
+          'log.item3Desc': 'A soli 15–25 minuti lungo la litoranea si trovano le dune dorate di Sabaudia e i vicoli bianchi a picco sul mare di Sperlonga.',
+          'log.item4Title': 'LA REGOLA DEL TRAMONTO',
+          'log.item4Desc': 'Ammira il tramonto dal Tempio di Giove Anxur e rientra all’Hotel Poseidon per uno spritz serale accanto alla piscina illuminata.',
+          'footer.address': 'Via Piemonte, Terracina, Italia',
+          'footer.navHeading': 'NAVIGAZIONE',
+          'footer.legalHeading': 'NOTE LEGALI',
+          'footer.privacy': 'PRIVACY'
+        },
+        se: {
+          'nav.ship': 'SKEPPET',
+          'nav.cabins': 'HYTTER',
+          'nav.gallery': 'GALLERI',
+          'nav.voyage': 'UTFLYKTER',
+          'nav.contact': 'KONTAKT',
+          'cta.bookDirect': 'BOKA DIREKT',
+          'voyage.eyebrow': 'HEMMAHAMN · TERRACINA & UTFLYKTER',
+          'voyage.heroTitle': 'Ta Ut Din <em class="italic font-normal text-light-secondary">Kurs.</em>',
+          'voyage.heroLead': 'Från klipptemplet Jupiter Anxur intill hotellet till Ponzas turkosa vikar och dagsutflykter till Rom och Neapel.',
+          'voyage.exploreRoute': 'UTFORSKA RUTTEN',
+          'voyage.baseBadge': 'HEMMAHAMN · 50M TILL HAVET',
+          'voyage.baseCity': 'Terracina, Italien',
+          'stop1.eyebrow': 'PRECIS UTANFÖR · 50M TILL PROMENADEN',
+          'stop1.title': 'Terracina: Strandpromenad, Gamla stan & Jupiter Anxur',
+          'stop1.desc': 'Kliv 50 meter ut från Hotel Poseidon till Terracinas palmkantade strandpromenad (Lungomare Circe)—gjord för morgonpromenader, cykelturer med våra hotellcyklar, gelaterior och middag vid havet—innan du strosar genom Gamla stans historiska gränder och fortsätter upp till Jupiter Anxurs tempel.',
+          'stop1.feat1Title': 'STRANDPROMENADEN',
+          'stop1.feat1Desc': 'Palmer, cykelväg & restauranger',
+          'stop1.feat2Title': 'GAMLA STAN & TEMPEL',
+          'stop1.feat2Desc': 'Historisk piazza och solnedgång',
+          'stop2.eyebrow': 'KUSTGRANNAR · 15–25 MIN MED BIL',
+          'stop2.title': 'San Felice Circeo, Sabaudia & Sperlonga',
+          'stop2.desc': 'Bara 15–25 minuter längs kusten ligger tre pärlor: San Felice Circeos dramatiska udde och klippby, Sabaudias gyllene sanddyner och Sperlongas vitkalkade gränder ovanför havet.',
+          'stop3.eyebrow': 'TERRACINAS HAMN · 60 MIN FÄRJA',
+          'stop3.title': 'Ponza',
+          'stop3.desc': 'Roms mest älskade öparadis. Ta morgonfärjan från Terracinas hamn bara minuter från hotellet till pastellfärgade klipphus och turkosa havsgrottor—och återvänd samma kväll för ett dopp eller en aperitivo vid poolen.',
+          'stop4.eyebrow': 'TÅG MONTE SAN BIAGIO · 60 MIN',
+          'stop4.title': 'Rom',
+          'stop4.desc': 'Kejsarhistoria möter lokala espressobarer. Direkttåg från närliggande Monte San Biagio–Terracina Mare tar dig rakt in till Roma Termini på omkring en timme—perfekt för en heldag i staden innan du återvänder till havet.',
+          'stop5.eyebrow': 'MOTORVÄG & TÅG · 90 MIN',
+          'stop5.title': 'Neapel',
+          'stop5.desc': 'En stad fylld av rå energi och barock prakt. Från anrika vedeldade pizzerior till Arkeologiska nationalmuseet och båtar mot Capri bjuder Neapel på överraskningar i varje gathörn.',
+          'stop6.eyebrow': 'SÖDERUT LÄNGS KUSTEN · CA 2 TIM',
+          'stop6.title': 'Pompeji & Vesuvius',
+          'stop6.desc': 'Vandra längs Pompejis antika romerska gator bevarade under Vesuvius—en oförglömlig dagsutflykt söderut längs kusten.',
+          'log.title': '<em class="italic font-normal block">Loggboken</em>',
+          'log.quote': '”Från Hotel Poseidon sätter morgonfärjan dig i land på Ponza vid tio—och ett direkttåg tar dig in till centrala Rom lagom till lunch.”',
+          'log.item1Title': 'MORGONFÄRJOR TILL PONZA',
+          'log.item1Desc': 'Ta den tidiga överfarten från Terracinas hamn—fem minuter från Hotel Poseidon—och nå Ponzas badvikar innan förmiddagsträngseln.',
+          'log.item2Title': 'TÅG TILL ROM & NEAPEL',
+          'log.item2Desc': 'Täta avgångar förbinder Monte San Biagio–Terracina Mare med Roma Termini på cirka 60 minuter och Napoli Centrale på cirka 90 minuter.',
+          'log.item3Title': 'NÄRA SPERLONGA & SABAUDIA',
+          'log.item3Desc': 'Bara 15–25 minuter bort längs kusten väntar Sabaudias sanddyner och vitkalkade gränder i klipporten Sperlonga.',
+          'log.item4Title': 'GYLLENE TIMMENS REGEL',
+          'log.item4Desc': 'Se solnedgången från Jupiter Anxurs tempel och återvänd till Hotel Poseidon för en sval spritz vid den upplysta poolen.',
+          'footer.address': 'Via Piemonte, Terracina, Italien',
+          'footer.navHeading': 'NAVIGATION',
+          'footer.legalHeading': 'JURIDIK',
+          'footer.privacy': 'INTEGRITET'
+        },
+        fr: {
+          'nav.ship': 'LE NAVIRE',
+          'nav.cabins': 'CABINES',
+          'nav.gallery': 'GALERIE',
+          'nav.voyage': 'VOYAGE',
+          'nav.contact': 'CONTACT',
+          'cta.bookDirect': 'RÉSERVER',
+          'voyage.eyebrow': "PORT D'ATTACHE · TERRACINA & ALENTOURS",
+          'voyage.heroTitle': 'Tracez Votre <em class="italic font-normal text-light-secondary">Cap.</em>',
+          'voyage.heroLead': 'Du sanctuaire perché de Jupiter Anxur à deux pas, jusqu’aux criques volcaniques de Ponza et aux rues éternelles de Rome et Naples.',
+          'voyage.exploreRoute': "EXPLORER L'ITINÉRAIRE",
+          'voyage.baseBadge': "PORT D'ATTACHE · 50M DE LA MER",
+          'voyage.baseCity': 'Terracina, Italie',
+          'stop1.eyebrow': 'À DEUX PAS · 50M DE LA PROMENADE',
+          'stop1.title': 'Terracina : Promenade, Vieille Ville & Jupiter Anxur',
+          'stop1.desc': "À 50 mètres de l'Hôtel Poseidon s'étend la promenade côtière bordée de palmiers (Lungomare Circe)—idéale pour vos balades matinales, virées à vélo, glaciers et tables en bord de mer—avant de flâner dans la vieille ville historique et de monter au Temple de Jupiter Anxur.",
+          'stop1.feat1Title': 'PROMENADE MARITIME',
+          'stop1.feat1Desc': 'Palmiers, piste cyclable & tables',
+          'stop1.feat2Title': 'VIEILLE VILLE & TEMPLE',
+          'stop1.feat2Desc': 'Place historique et coucher de soleil',
+          'stop2.eyebrow': 'VOISINES CÔTIÈRES · 15–25 MIN EN VOITURE',
+          'stop2.title': 'San Felice Circeo, Sabaudia & Sperlonga',
+          'stop2.desc': 'À seulement 15–25 minutes le long du littoral vous attendent trois joyaux : le promontoire et village perché de San Felice Circeo, les dunes dorées de Sabaudia et les ruelles blanches de Sperlonga.',
+          'stop3.eyebrow': 'PORT DE TERRACINA · 60 MIN EN FERRY',
+          'stop3.title': 'Ponza',
+          'stop3.desc': "L'escapade insulaire préférée des Romains. Embarquez le matin au port de Terracina, à quelques minutes de l'hôtel, vers les façades pastel et grottes turquoise—et rentrez le soir même pour un bain ou un apéritif au bord de la piscine.",
+          'stop4.eyebrow': 'TRAIN MONTE SAN BIAGIO · 60 MIN',
+          'stop4.title': 'Rome',
+          'stop4.desc': "Histoire impériale et comptoirs à espresso. Les trains directs depuis la gare voisine de Monte San Biagio–Terracina Mare rejoignent Roma Termini en environ une heure—idéal pour passer la journée à Rome avant de retrouver la mer.",
+          'stop5.eyebrow': 'AUTOROUTE & TRAIN · 90 MIN',
+          'stop5.title': 'Naples',
+          'stop5.desc': 'Ville d’énergie brute et de splendeur baroque. Des pizzerias historiques au feu de bois au Musée Archéologique National et aux embarcadères vers Capri, Naples émerveille à chaque détour.',
+          'stop6.eyebrow': 'EXCURSION CÔTE SUD · ~2H DE ROUTE',
+          'stop6.title': 'Pompéi & Vésuve',
+          'stop6.desc': 'Parcourez les rues antiques de Pompéi figées au pied du Vésuve—une escapade inoubliable vers le sud, facile à rejoindre le long de la côte.',
+          'log.title': 'Le Journal de <em class="italic font-normal block">Bord</em>',
+          'log.quote': '« Depuis l’Hôtel Poseidon, un ferry matinal vous dépose à Ponza dès dix heures—et un train direct vous emmène déjeuner au cœur de Rome. »',
+          'log.item1Title': 'FERRIES DU MATIN POUR PONZA',
+          'log.item1Desc': "Embarquez tôt au port de Terracina—à cinq minutes de l'Hôtel Poseidon—pour profiter des criques de Ponza avant l'affluence.",
+          'log.item2Title': 'TRAIN VERS ROME & NAPLES',
+          'log.item2Desc': 'Des trains fréquents relient Monte San Biagio–Terracina Mare à Roma Termini en ~60 min et Napoli Centrale en ~90 min.',
+          'log.item3Title': 'SPERLONGA & SABAUDIA TOUT PRÈS',
+          'log.item3Desc': 'À seulement 15–25 minutes le long du littoral vous attendent les dunes de Sabaudia et les ruelles blanches de Sperlonga.',
+          'log.item4Title': "LA RÈGLE DE L'HEURE DORÉE",
+          'log.item4Desc': "Admirez le coucher de soleil depuis le Temple de Jupiter Anxur, puis rentrez savourer un spritz au bord de la piscine illuminée de l'Hôtel Poseidon.",
+          'footer.address': 'Via Piemonte, Terracina, Italie',
+          'footer.navHeading': 'NAVIGATION',
+          'footer.legalHeading': 'MENTIONS LÉGALES',
+          'footer.privacy': 'CONFIDENTIALITÉ'
+        }
+      };
+
+      const BEDDY_LANG = { en: 'en', it: 'it', se: 'en', fr: 'fr' };
+
+      function setLang(lang) {
+        const dict = I18N[lang] || I18N.en;
+        document.documentElement.lang = lang === 'se' ? 'sv' : lang;
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key]) el.textContent = dict[key];
         });
-    </script>
-</body>
-</html>
+        document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+          const key = el.getAttribute('data-i18n-html');
+          if (dict[key]) el.innerHTML = dict[key];
+        });
+        document.querySelectorAll('a[href*="hotelposeidonterracina.beddy.io"]').forEach((a) => {
+          a.href = 'https://hotelposeidonterracina.beddy.io/#/(beddy:home)?lang=' + (BEDDY_LANG[lang] || 'en');
+        });
+        try { localStorage.setItem('poseidon_lang', typeof currentLang !== 'undefined' ? currentLang : lang); } catch (e) {}
+        const beddySlot = document.getElementById('beddy-widget-slot');
+        if (beddySlot) {
+          const bLang = BEDDY_LANG[typeof currentLang !== 'undefined' ? currentLang : lang] || 'en';
+          const existingBar = beddySlot.querySelector('beddy-bar');
+          if (!existingBar || existingBar.getAttribute('lang') !== bLang) {
+            beddySlot.innerHTML = '<beddy-bar lang="' + bLang + '" widgetcode="9dddb00bb719d"></beddy-bar>';
+          }
+        }
+        document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
+          const active = btn.getAttribute('data-lang-btn') === lang;
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+          btn.classList.toggle('text-light-secondary', active);
+          btn.classList.toggle('border-b-2', active);
+          btn.classList.toggle('border-light-secondary', active);
+          btn.classList.toggle('pb-0.5', active);
+          btn.classList.toggle('text-light-on-surface-variant', !active);
+          btn.classList.toggle('hover:text-light-on-surface', !active);
+        });
+      }
 
+      document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
+        btn.addEventListener('click', () => setLang(btn.getAttribute('data-lang-btn')));
+      });
+    
+      // Responsive mobile & iPad portrait navigation drawer
+      const mNavToggle = document.getElementById('m-nav-toggle');
+      const mNavDrawer = document.getElementById('m-nav-drawer');
+      const mNavIcon = document.getElementById('m-nav-icon');
+      if (mNavToggle && mNavDrawer) {
+        const closeDrawer = () => {
+          mNavDrawer.hidden = true;
+          mNavToggle.setAttribute('aria-expanded', 'false');
+          if (mNavIcon) mNavIcon.textContent = 'menu';
+        };
+        mNavToggle.addEventListener('click', () => {
+          const isOpen = !mNavDrawer.hidden;
+          if (isOpen) {
+            closeDrawer();
+          } else {
+            mNavDrawer.hidden = false;
+            mNavToggle.setAttribute('aria-expanded', 'true');
+            if (mNavIcon) mNavIcon.textContent = 'close';
+          }
+        });
+        mNavDrawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeDrawer));
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !mNavDrawer.hidden) closeDrawer();
+        });
+      }
+
+      // Default to Italian (IT) for first-time visitors; honor ?lang= or saved user preference
+      try {
+        const urlLang = new URLSearchParams(window.location.search).get('lang');
+        const savedLang = urlLang || localStorage.getItem('poseidon_lang') || 'it';
+        setLang(I18N[savedLang] ? savedLang : 'it');
+      } catch (e) {
+        setLang('it');
+      }
+
+    })();
+  </script>
+
+
+
+</body></html>
