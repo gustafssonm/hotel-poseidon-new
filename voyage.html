@@ -1,14 +1,16 @@
 <!DOCTYPE html><html lang="it"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Voyage & Surroundings | Hotel Poseidon Terracina</title>
+    <title>Terracina, Ponza & Dintorni | Hotel Poseidon Terracina</title>
   <link rel="canonical" href="https://hotelposeidon-terracina.com/voyage.html">
-  <meta name="description" content="Chart your course from Hotel Poseidon Terracina: Temple of Jupiter Anxur, San Felice Circeo, Sperlonga, Ponza ferries, Rome, Naples, and Pompeii.">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <meta name="description" content="Scopri Terracina, il Tempio di Giove Anxur, San Felice Circeo, Sabaudia, Sperlonga, Ponza, Roma e Napoli partendo dall'Hotel Poseidon sul mare.">
+  <link rel="icon" type="image/svg+xml" href="assets/site/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/site/favicon-192.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/site/apple-touch-icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Voyage & Surroundings | Hotel Poseidon Terracina">
-  <meta property="og:description" content="Chart your course from Hotel Poseidon Terracina: Temple of Jupiter Anxur, San Felice Circeo, Sperlonga, Ponza ferries, Rome, Naples, and Pompeii.">
+  <meta property="og:title" content="Terracina, Ponza & Dintorni | Hotel Poseidon Terracina">
+  <meta property="og:description" content="Scopri Terracina, il Tempio di Giove Anxur, San Felice Circeo, Sabaudia, Sperlonga, Ponza, Roma e Napoli partendo dall'Hotel Poseidon sul mare.">
   <meta property="og:url" content="https://hotelposeidon-terracina.com/voyage.html">
   <meta property="og:image" content="https://hotelposeidon-terracina.com/assets/site/photo-01.jpg">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
@@ -878,14 +880,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         });
       }
 
-      // Default to Italian (IT) for first-time visitors; honor ?lang= or saved user preference
-      try {
-        const urlLang = new URLSearchParams(window.location.search).get('lang');
-        const savedLang = urlLang || localStorage.getItem('poseidon_lang') || 'it';
-        setLang(I18N[savedLang] ? savedLang : 'it');
-      } catch (e) {
-        setLang('it');
+      // Auto-detect visitor browser language (SV/FR/EN/IT) on first visit; honor ?lang= or saved manual choice
+      function detectInitialLang() {
+        try {
+          const urlLang = new URLSearchParams(window.location.search).get('lang');
+          if (urlLang && I18N[urlLang]) return urlLang;
+          const savedLang = localStorage.getItem('poseidon_lang');
+          if (savedLang && I18N[savedLang]) return savedLang;
+        } catch (e) {}
+        const navLang = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+        if (navLang.startsWith('sv')) return 'se';
+        if (navLang.startsWith('fr')) return 'fr';
+        if (navLang.startsWith('en')) return 'en';
+        return 'it';
       }
+      setLang(detectInitialLang());
 
     })();
   </script>

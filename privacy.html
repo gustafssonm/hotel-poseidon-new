@@ -3,12 +3,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy & Cookie Policy | Hotel Poseidon Terracina</title>
   <link rel="canonical" href="https://hotelposeidon-terracina.com/privacy.html">
-  <meta name="description" content="Privacy and Cookie Policy for Hotel Poseidon Terracina (SO.GE.A.T. SRL · P.IVA 01950970598 · CIN IT059032A1I3P29EBF).">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <meta name="description" content="Informativa sulla privacy e cookie policy di Hotel Poseidon Terracina (SO.GE.A.T. SRL).">
+  <link rel="icon" type="image/svg+xml" href="assets/site/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/site/favicon-192.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/site/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Privacy & Cookie Policy | Hotel Poseidon Terracina">
-  <meta property="og:description" content="Privacy and Cookie Policy for Hotel Poseidon Terracina (SO.GE.A.T. SRL · P.IVA 01950970598 · CIN IT059032A1I3P29EBF).">
+  <meta property="og:description" content="Informativa sulla privacy e cookie policy di Hotel Poseidon Terracina (SO.GE.A.T. SRL).">
   <meta property="og:url" content="https://hotelposeidon-terracina.com/privacy.html">
   <meta property="og:image" content="https://hotelposeidon-terracina.com/assets/site/photo-01.jpg">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
@@ -705,14 +707,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         });
       }
 
-      // Default to Italian (IT) for first-time visitors; honor ?lang= or saved user preference
-      try {
-        const urlLang = new URLSearchParams(window.location.search).get('lang');
-        const savedLang = urlLang || localStorage.getItem('poseidon_lang') || 'it';
-        setLang(I18N[savedLang] ? savedLang : 'it');
-      } catch (e) {
-        setLang('it');
+      // Auto-detect visitor browser language (SV/FR/EN/IT) on first visit; honor ?lang= or saved manual choice
+      function detectInitialLang() {
+        try {
+          const urlLang = new URLSearchParams(window.location.search).get('lang');
+          if (urlLang && I18N[urlLang]) return urlLang;
+          const savedLang = localStorage.getItem('poseidon_lang');
+          if (savedLang && I18N[savedLang]) return savedLang;
+        } catch (e) {}
+        const navLang = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+        if (navLang.startsWith('sv')) return 'se';
+        if (navLang.startsWith('fr')) return 'fr';
+        if (navLang.startsWith('en')) return 'en';
+        return 'it';
       }
+      setLang(detectInitialLang());
 
     })();
   </script>

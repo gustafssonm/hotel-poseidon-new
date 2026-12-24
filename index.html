@@ -1,14 +1,16 @@
 <!DOCTYPE html><html lang="it"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hotel Poseidon Terracina | Boutique Coastal Hotel by the Sea</title>
+    <title>Hotel Poseidon Terracina | Boutique Hotel sul Mare</title>
   <link rel="canonical" href="https://hotelposeidon-terracina.com/">
-  <meta name="description" content="Ship-shaped boutique coastal hotel 50 meters from Terracina's sandy beach, with 48 bright cabins, main and kids swimming pools, buffet breakfast, and direct booking privileges. Reopening April 23, 2027.">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <meta name="description" content="Boutique hotel a forma di nave a 50 metri dalla spiaggia sabbiosa di Terracina. 48 camere con balcone o patio, due piscine, colazione a buffet inclusa e vantaggi prenotazione diretta. Riapertura 23 aprile 2027.">
+  <link rel="icon" type="image/svg+xml" href="assets/site/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/site/favicon-192.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/site/apple-touch-icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Hotel Poseidon Terracina | Boutique Coastal Hotel by the Sea">
-  <meta property="og:description" content="Ship-shaped boutique coastal hotel 50 meters from Terracina's sandy beach, with 48 bright cabins, main and kids swimming pools, buffet breakfast, and direct booking privileges. Reopening April 23, 2027.">
+  <meta property="og:title" content="Hotel Poseidon Terracina | Boutique Hotel sul Mare">
+  <meta property="og:description" content="Boutique hotel a forma di nave a 50 metri dalla spiaggia sabbiosa di Terracina. 48 camere con balcone o patio, due piscine, colazione a buffet inclusa e vantaggi prenotazione diretta. Riapertura 23 aprile 2027.">
   <meta property="og:url" content="https://hotelposeidon-terracina.com/">
   <meta property="og:image" content="https://hotelposeidon-terracina.com/assets/site/photo-01.jpg">
   <script charset="UTF-8" defer src="https://cdn.beddy.io/bol-v2/prod/beddy-bar-web-component.js"></script>
@@ -172,7 +174,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     "@context": "https://schema.org",
     "@type": "Hotel",
     "name": "Hotel Poseidon",
-    "description": "Ship-shaped boutique coastal hotel 50 meters from Terracina's sandy beach, with 48 bright cabins, main and kids swimming pools, buffet breakfast, free outdoor parking, and paid indoor garage.",
+    "description": "Boutique hotel a forma di nave a 50 metri dalla spiaggia sabbiosa di Terracina, con 48 camere luminose, piscina principale e piscina bimbi, colazione a buffet inclusa, parcheggio esterno gratuito e garage coperto.",
     "url": "https://hotelposeidon-terracina.com/",
     "telephone": "+39 0773 733660",
     "email": "info@poseidonterracina.com",
@@ -2130,14 +2132,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         });
       }
 
-      // Default to Italian (IT) for first-time visitors; honor ?lang= or saved user preference
-      try {
-        const urlLang = new URLSearchParams(window.location.search).get('lang');
-        const savedLang = urlLang || localStorage.getItem('poseidon_lang') || 'it';
-        setLang(I18N[savedLang] ? savedLang : 'it');
-      } catch (e) {
-        setLang('it');
+      // Auto-detect visitor browser language (SV/FR/EN/IT) on first visit; honor ?lang= or saved manual choice
+      function detectInitialLang() {
+        try {
+          const urlLang = new URLSearchParams(window.location.search).get('lang');
+          if (urlLang && I18N[urlLang]) return urlLang;
+          const savedLang = localStorage.getItem('poseidon_lang');
+          if (savedLang && I18N[savedLang]) return savedLang;
+        } catch (e) {}
+        const navLang = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+        if (navLang.startsWith('sv')) return 'se';
+        if (navLang.startsWith('fr')) return 'fr';
+        if (navLang.startsWith('en')) return 'en';
+        return 'it';
       }
+      setLang(detectInitialLang());
 
       // Dynamic active menu highlight on index.html (THE SHIP / CABINS / CONTACT)
       const sectionNavMap = [
