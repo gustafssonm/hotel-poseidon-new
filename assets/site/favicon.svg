@@ -14,7 +14,7 @@
 
   </defs>
   
-  <g transform="translate(200,200) scale(0.92) translate(-200,-200)">
+  <g transform="translate(200,200) scale(1.045) translate(-200,-200)">
     <path d="M 220.21,77.15 A 124.50,124.50 0 0 1 322.85,179.79" fill="none" stroke="url(#goldGrad)" stroke-width="8.60"/>
     <path d="M 226.48,94.26 A 109.00,109.00 0 0 1 305.74,173.52" fill="none" stroke="url(#goldGrad)" stroke-width="7.91"/>
     <line x1="238.98" y1="128.39" x2="275.66" y2="124.34" stroke="url(#goldGrad)" stroke-width="7.57" stroke-linecap="round"/>
