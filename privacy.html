@@ -195,7 +195,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </nav>
 
         <div class="flex items-center gap-2 sm:gap-3 lg:gap-4 xl:gap-5 shrink-0">
-          <div class="flex items-center gap-1.5 sm:gap-2.5 lg:gap-2.5 xl:gap-3" role="group" aria-label="Language selection">
+          <div class="hidden md:flex items-center gap-2.5 xl:gap-3" role="group" aria-label="Language selection">
             <button type="button" data-lang-btn="it" aria-pressed="true" class="text-light-secondary border-b-2 border-light-secondary pb-0.5 cursor-pointer">
               <span data-design-text-token="label-md" class="font-label text-[11px] xl:text-label-md font-bold">IT</span>
             </button>
@@ -239,6 +239,26 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <a href="#privacy-top" class="m-nav-link text-light-secondary font-bold uppercase tracking-widest py-1.5 transition-colors duration-state-change border-t border-light-outline-variant/60 pt-3 mt-1">
           <span data-design-text-token="label-sm" data-i18n="footer.privacy" class="font-label text-label-sm">PRIVACY</span>
         </a>
+        <div class="md:hidden mt-2 px-3.5 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant/60 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-1.5 text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-base text-light-secondary" aria-hidden="true">language</span>
+            <span data-design-text-token="label-sm" data-i18n="nav.language" class="font-label text-[11px] font-bold uppercase tracking-widest">LINGUA</span>
+          </div>
+          <div class="flex items-center gap-3.5" role="group" aria-label="Mobile language selection">
+            <button type="button" data-lang-btn="it" aria-pressed="true" class="text-light-secondary border-b-2 border-light-secondary pb-0.5 cursor-pointer">
+              <span data-design-text-token="label-md" class="font-label text-label-md font-bold">IT</span>
+            </button>
+            <button type="button" data-lang-btn="en" aria-pressed="false" class="text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md" class="font-label text-label-md font-bold">EN</span>
+            </button>
+            <button type="button" data-lang-btn="fr" aria-pressed="false" class="text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md" class="font-label text-label-md font-bold">FR</span>
+            </button>
+            <button type="button" data-lang-btn="se" aria-pressed="false" class="text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md" class="font-label text-label-md font-bold">SE</span>
+            </button>
+          </div>
+        </div>
       </nav>
     </header>
 
@@ -466,6 +486,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           'nav.gallery': 'GALLERY',
           'nav.voyage': 'VOYAGE',
           'nav.contact': 'CONTACT',
+          'nav.language': 'LANGUAGE',
           'cta.bookDirect': 'BOOK DIRECT',
           'privacy.title': 'Privacy &amp; <em class="italic font-normal block">Cookie Policy</em>',
           'privacy.subtitle': 'Transparency and data protection at the heart of our maritime hospitality.',
@@ -504,6 +525,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           'nav.gallery': 'GALLERIA',
           'nav.voyage': 'DINTORNI',
           'nav.contact': 'CONTATTI',
+          'nav.language': 'LINGUA',
           'cta.bookDirect': 'PRENOTA ORA',
           'privacy.title': 'Privacy &amp; <em class="italic font-normal block">Cookie Policy</em>',
           'privacy.subtitle': 'Trasparenza e tutela dei dati personali al centro della nostra ospitalità sul mare.',
@@ -542,6 +564,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           'nav.gallery': 'GALLERI',
           'nav.voyage': 'UTFLYKTER',
           'nav.contact': 'KONTAKT',
+          'nav.language': 'SPRÅK',
           'cta.bookDirect': 'BOKA DIREKT',
           'privacy.title': 'Integritet &amp; <em class="italic font-normal block">Cookiepolicy</em>',
           'privacy.subtitle': 'Transparens och dataskydd i hjärtat av vår maritima gästfrihet.',
@@ -580,6 +603,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           'nav.gallery': 'GALERIE',
           'nav.voyage': 'VOYAGE',
           'nav.contact': 'CONTACT',
+          'nav.language': 'LANGUE',
           'cta.bookDirect': 'RÉSERVER',
           'privacy.title': 'Confidentialité &amp; <em class="italic font-normal block">Cookies</em>',
           'privacy.subtitle': 'Transparence et protection des données au cœur de notre hospitalité maritime.',
