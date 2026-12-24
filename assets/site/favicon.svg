@@ -1,50 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="1024" height="1024">
   <defs>
-    
     <linearGradient id="goldGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="400" y2="400">
-      <stop offset="0%" stop-color="#F2DDA2"/>
-      <stop offset="50%" stop-color="#D7B565"/>
-      <stop offset="100%" stop-color="#BA9240"/>
+      <stop offset="0%" stop-color="#CFA13E"/>
+      <stop offset="50%" stop-color="#B18325"/>
+      <stop offset="100%" stop-color="#8A6013"/>
     </linearGradient>
-    <linearGradient id="navyCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22364D"/>
-      <stop offset="50%" stop-color="#1F3044"/>
-      <stop offset="100%" stop-color="#172536"/>
-    </linearGradient>
-
   </defs>
-  
   <g transform="translate(200,200) scale(1.045) translate(-200,-200)">
-    <path d="M 220.21,77.15 A 124.50,124.50 0 0 1 322.85,179.79" fill="none" stroke="url(#goldGrad)" stroke-width="8.60"/>
-    <path d="M 226.48,94.26 A 109.00,109.00 0 0 1 305.74,173.52" fill="none" stroke="url(#goldGrad)" stroke-width="7.91"/>
-    <line x1="238.98" y1="128.39" x2="275.66" y2="124.34" stroke="url(#goldGrad)" stroke-width="7.57" stroke-linecap="round"/>
-    <line x1="271.61" y1="161.02" x2="275.66" y2="124.34" stroke="url(#goldGrad)" stroke-width="7.57" stroke-linecap="round"/>
-    <line x1="247.73" y1="152.27" x2="275.66" y2="124.34" stroke="url(#goldGrad)" stroke-width="7.31" stroke-linecap="round"/>
-    <path d="M 322.85,220.21 A 124.50,124.50 0 0 1 220.21,322.85" fill="none" stroke="url(#goldGrad)" stroke-width="8.60"/>
-    <path d="M 305.74,226.48 A 109.00,109.00 0 0 1 226.48,305.74" fill="none" stroke="url(#goldGrad)" stroke-width="7.91"/>
-    <line x1="271.61" y1="238.98" x2="275.66" y2="275.66" stroke="url(#goldGrad)" stroke-width="7.57" stroke-linecap="round"/>
-    <line x1="238.98" y1="271.61" x2="275.66" y2="275.66" stroke="url(#goldGrad)" stroke-width="7.57" stroke-linecap="round"/>
-    <line x1="247.73" y1="247.73" x2="275.66" y2="275.66" stroke="url(#goldGrad)" stroke-width="7.31" stroke-linecap="round"/>
-    <path d="M 179.79,322.85 A 124.50,124.50 0 0 1 77.15,220.21" fill="none" stroke="url(#goldGrad)" stroke-width="8.60"/>
-    <path d="M 173.52,305.74 A 109.00,109.00 0 0 1 94.26,226.48" fill="none" stroke="url(#goldGrad)" stroke-width="7.91"/>
-    <line x1="161.02" y1="271.61" x2="124.34" y2="275.66" stroke="url(#goldGrad)" stroke-width="7.57" stroke-linecap="round"/>
-    <line x1="128.39" y1="238.98" x2="124.34" y2="275.66" stroke="url(#goldGrad)" stroke-width="7.57" stroke-linecap="round"/>
-    <line x1="152.27" y1="247.73" x2="124.34" y2="275.66" stroke="url(#goldGrad)" stroke-width="7.31" stroke-linecap="round"/>
-    <path d="M 77.15,179.79 A 124.50,124.50 0 0 1 179.79,77.15" fill="none" stroke="url(#goldGrad)" stroke-width="8.60"/>
-    <path d="M 94.26,173.52 A 109.00,109.00 0 0 1 173.52,94.26" fill="none" stroke="url(#goldGrad)" stroke-width="7.91"/>
-    <line x1="128.39" y1="161.02" x2="124.34" y2="124.34" stroke="url(#goldGrad)" stroke-width="7.57" stroke-linecap="round"/>
-    <line x1="161.02" y1="128.39" x2="124.34" y2="124.34" stroke="url(#goldGrad)" stroke-width="7.57" stroke-linecap="round"/>
-    <line x1="152.27" y1="152.27" x2="124.34" y2="124.34" stroke="url(#goldGrad)" stroke-width="7.31" stroke-linecap="round"/>
-    <polygon points="200.00,22.00 247.73,152.27 378.00,200.00 247.73,247.73 200.00,378.00 152.27,247.73 22.00,200.00 152.27,152.27" fill="none" stroke="url(#goldGrad)" stroke-width="8.60" stroke-linejoin="miter" stroke-miterlimit="12"/>
-    <line x1="200.00" y1="191.40" x2="200.00" y2="22.00" stroke="url(#goldGrad)" stroke-width="7.57"/>
-    <line x1="206.08" y1="193.92" x2="247.73" y2="152.27" stroke="url(#goldGrad)" stroke-width="7.57"/>
-    <line x1="208.60" y1="200.00" x2="378.00" y2="200.00" stroke="url(#goldGrad)" stroke-width="7.57"/>
-    <line x1="206.08" y1="206.08" x2="247.73" y2="247.73" stroke="url(#goldGrad)" stroke-width="7.57"/>
-    <line x1="200.00" y1="208.60" x2="200.00" y2="378.00" stroke="url(#goldGrad)" stroke-width="7.57"/>
-    <line x1="193.92" y1="206.08" x2="152.27" y2="247.73" stroke="url(#goldGrad)" stroke-width="7.57"/>
-    <line x1="191.40" y1="200.00" x2="22.00" y2="200.00" stroke="url(#goldGrad)" stroke-width="7.57"/>
-    <line x1="193.92" y1="193.92" x2="152.27" y2="152.27" stroke="url(#goldGrad)" stroke-width="7.57"/>
-    <circle cx="200.0" cy="200.0" r="8.60" fill="none" stroke="url(#goldGrad)" stroke-width="6.54"/>
+    <path d="M 220.21,77.15 A 124.50,124.50 0 0 1 322.85,179.79" fill="none" stroke="url(#goldGrad)" stroke-width="10.20"/>
+    <path d="M 226.48,94.26 A 109.00,109.00 0 0 1 305.74,173.52" fill="none" stroke="url(#goldGrad)" stroke-width="9.20"/>
+    <line x1="238.98" y1="128.39" x2="275.66" y2="124.34" stroke="url(#goldGrad)" stroke-width="8.80" stroke-linecap="round"/>
+    <line x1="271.61" y1="161.02" x2="275.66" y2="124.34" stroke="url(#goldGrad)" stroke-width="8.80" stroke-linecap="round"/>
+    <line x1="247.73" y1="152.27" x2="275.66" y2="124.34" stroke="url(#goldGrad)" stroke-width="8.80" stroke-linecap="round"/>
+    <path d="M 322.85,220.21 A 124.50,124.50 0 0 1 220.21,322.85" fill="none" stroke="url(#goldGrad)" stroke-width="10.20"/>
+    <path d="M 305.74,226.48 A 109.00,109.00 0 0 1 226.48,305.74" fill="none" stroke="url(#goldGrad)" stroke-width="9.20"/>
+    <line x1="271.61" y1="238.98" x2="275.66" y2="275.66" stroke="url(#goldGrad)" stroke-width="8.80" stroke-linecap="round"/>
+    <line x1="238.98" y1="271.61" x2="275.66" y2="275.66" stroke="url(#goldGrad)" stroke-width="8.80" stroke-linecap="round"/>
+    <line x1="247.73" y1="247.73" x2="275.66" y2="275.66" stroke="url(#goldGrad)" stroke-width="8.80" stroke-linecap="round"/>
+    <path d="M 179.79,322.85 A 124.50,124.50 0 0 1 77.15,220.21" fill="none" stroke="url(#goldGrad)" stroke-width="10.20"/>
+    <path d="M 173.52,305.74 A 109.00,109.00 0 0 1 94.26,226.48" fill="none" stroke="url(#goldGrad)" stroke-width="9.20"/>
+    <line x1="161.02" y1="271.61" x2="124.34" y2="275.66" stroke="url(#goldGrad)" stroke-width="8.80" stroke-linecap="round"/>
+    <line x1="128.39" y1="238.98" x2="124.34" y2="275.66" stroke="url(#goldGrad)" stroke-width="8.80" stroke-linecap="round"/>
+    <line x1="152.27" y1="247.73" x2="124.34" y2="275.66" stroke="url(#goldGrad)" stroke-width="8.80" stroke-linecap="round"/>
+    <path d="M 77.15,179.79 A 124.50,124.50 0 0 1 179.79,77.15" fill="none" stroke="url(#goldGrad)" stroke-width="10.20"/>
+    <path d="M 94.26,173.52 A 109.00,109.00 0 0 1 173.52,94.26" fill="none" stroke="url(#goldGrad)" stroke-width="9.20"/>
+    <line x1="128.39" y1="161.02" x2="124.34" y2="124.34" stroke="url(#goldGrad)" stroke-width="8.80" stroke-linecap="round"/>
+    <line x1="161.02" y1="128.39" x2="124.34" y2="124.34" stroke="url(#goldGrad)" stroke-width="8.80" stroke-linecap="round"/>
+    <line x1="152.27" y1="152.27" x2="124.34" y2="124.34" stroke="url(#goldGrad)" stroke-width="8.80" stroke-linecap="round"/>
+    <polygon points="200.00,22.00 247.73,152.27 378.00,200.00 247.73,247.73 200.00,378.00 152.27,247.73 22.00,200.00 152.27,152.27" fill="none" stroke="url(#goldGrad)" stroke-width="10.20" stroke-linejoin="miter" stroke-miterlimit="12"/>
+    <line x1="200.00" y1="191.40" x2="200.00" y2="22.00" stroke="url(#goldGrad)" stroke-width="8.80"/>
+    <line x1="206.08" y1="193.92" x2="247.73" y2="152.27" stroke="url(#goldGrad)" stroke-width="8.80"/>
+    <line x1="208.60" y1="200.00" x2="378.00" y2="200.00" stroke="url(#goldGrad)" stroke-width="8.80"/>
+    <line x1="206.08" y1="206.08" x2="247.73" y2="247.73" stroke="url(#goldGrad)" stroke-width="8.80"/>
+    <line x1="200.00" y1="208.60" x2="200.00" y2="378.00" stroke="url(#goldGrad)" stroke-width="8.80"/>
+    <line x1="193.92" y1="206.08" x2="152.27" y2="247.73" stroke="url(#goldGrad)" stroke-width="8.80"/>
+    <line x1="191.40" y1="200.00" x2="22.00" y2="200.00" stroke="url(#goldGrad)" stroke-width="8.80"/>
+    <line x1="193.92" y1="193.92" x2="152.27" y2="152.27" stroke="url(#goldGrad)" stroke-width="8.80"/>
+    <circle cx="200.0" cy="200.0" r="8.60" fill="none" stroke="url(#goldGrad)" stroke-width="7.60"/>
   </g>
-
 </svg>
