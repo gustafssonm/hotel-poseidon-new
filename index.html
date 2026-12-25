@@ -307,25 +307,25 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <main class="flex-1 flex flex-col">
 
       <!-- 1. AERIAL HERO + CRISP BEDDY BOOKING ENGINE -->
-      <section id="top" class="relative min-h-[560px] md:min-h-[620px] lg:min-h-[min(calc(100svh-72px),760px)] xl:min-h-[min(calc(100svh-80px),860px)] flex flex-col bg-light-on-surface text-light-on-primary">
+      <section id="top" class="relative min-h-[calc(100svh-64px)] md:min-h-[680px] lg:min-h-[min(calc(100svh-72px),760px)] xl:min-h-[min(calc(100svh-80px),860px)] flex flex-col bg-light-on-surface text-light-on-primary">
         <div class="absolute inset-0 overflow-hidden pointer-events-none">
-          <img fetchpriority="high" src="assets/site/photo-01.jpg" alt="Aerial golden-hour view of Hotel Poseidon&#39;s ship architecture, private swimming pool, and the Tyrrhenian Sea 50 meters away" class="absolute inset-0 w-full h-full object-cover object-[center_26%]">
+          <img fetchpriority="high" src="assets/site/photo-01.jpg" alt="Aerial golden-hour view of Hotel Poseidon&#39;s ship architecture, private swimming pool, and the Tyrrhenian Sea 50 meters away" class="absolute inset-0 w-full h-full object-cover object-[center_22%] lg:object-[center_26%]">
           <div class="absolute inset-0 bg-gradient-to-r from-light-on-surface/75 via-light-on-surface/25 to-transparent"></div>
-          <div class="absolute inset-0 bg-gradient-to-t from-light-on-surface/55 via-transparent to-transparent"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-light-on-surface/75 via-light-on-surface/25 to-transparent lg:from-light-on-surface/55 lg:via-transparent"></div>
         </div>
 
-        <div class="relative z-10 flex-1 max-w-7xl w-full mx-auto px-gutter-lg lg:px-page-margin pt-24 md:pt-20 lg:pt-12 pb-5 md:pb-6 lg:pb-6 flex flex-col justify-end gap-7 lg:gap-9">
+        <div class="relative z-10 flex-1 max-w-7xl w-full mx-auto px-5 sm:px-gutter-lg lg:px-page-margin pt-48 sm:pt-52 md:pt-44 lg:pt-12 pb-6 md:pb-7 lg:pb-6 flex flex-col justify-end gap-5 lg:gap-9">
 
-          <div class="max-w-xl lg:max-w-[440px] flex flex-col gap-3">
-            <span data-design-text-token="label-md" data-i18n="hero.eyebrow" class="font-label text-[11px] sm:text-label-md font-bold text-light-on-primary uppercase tracking-[0.11em] sm:tracking-widest">
+          <div class="max-w-xl lg:max-w-[440px] flex flex-col gap-2.5 lg:gap-3">
+            <span data-design-text-token="label-md" data-i18n="hero.eyebrow" class="font-label text-[10.5px] sm:text-label-md font-bold text-light-on-primary uppercase tracking-[0.09em] sm:tracking-widest">
               THE SHIP OF TERRACINA · BOUTIQUE COASTAL HOTEL
             </span>
 
-            <h1 data-design-text-token="display-lg" data-i18n-html="hero.title" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+            <h1 data-design-text-token="display-lg" data-i18n-html="hero.title" class="font-headline text-[34px] leading-[1.08] sm:text-[40px] md:text-display-lg text-light-on-primary text-balance">
               Drop anchor at the Tyrrhenian Coast&#39;s <em class="italic font-normal">coolest ship.</em>
             </h1>
 
-            <p data-design-text-token="body-lg" data-i18n="hero.lead" class="font-body text-body-lg text-light-surface text-pretty max-w-md lg:max-w-[460px] mt-3 lg:mt-4">
+            <p data-design-text-token="body-lg" data-i18n="hero.lead" class="font-body text-[15.5px] leading-[1.45] sm:text-body-lg text-light-surface text-pretty max-w-md lg:max-w-[460px] mt-1.5 lg:mt-4">
               50 meters from Terracina&#39;s sandy beach, where maritime architecture meets the timeless rhythm of the waves.
             </p>
           </div>
@@ -337,20 +337,89 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
 
-          <!-- MOBILE & IPAD PORTRAIT: Clean 1-Tap Direct Search Trigger (Opens Live Beddy Calendar Directly) -->
-          <div class="lg:hidden w-full max-w-xl">
-            <a href="https://hotelposeidonterracina.beddy.io/#/(beddy:home)?lang=it" target="_blank" rel="noopener noreferrer" data-beddy-link class="bg-light-surface-container-lowest text-light-primary rounded-lg px-4 py-3 md:px-5 md:py-3.5 shadow-xl border border-light-outline-variant border-b-2 border-b-light-secondary flex items-center justify-between gap-3 hover:border-light-secondary transition-colors">
-              <div class="flex items-center gap-3 min-w-0">
-                <span class="material-symbols-outlined text-title-lg text-light-secondary shrink-0" aria-hidden="true">calendar_month</span>
-                <div class="flex flex-col min-w-0">
-                  <span data-i18n="beddy.mobileTitle" class="font-title text-title-md text-light-primary leading-tight">Check 2027 Dates &amp; Rates</span>
-                  <span data-i18n="beddy.mobileSub" class="font-label text-[10.5px] sm:text-label-sm text-light-secondary uppercase tracking-wider mt-0.5 truncate">Best direct rate · Opens 23 April</span>
-                </div>
+          <!-- MOBILE & IPAD PORTRAIT: Stitch 2-Row Real Interactive Date, Guest & Coupon Picker (Hands off exact dates directly to Beddy) -->
+          <div id="m-beddy-card" class="lg:hidden w-full max-w-xl relative z-30">
+            <div class="bg-light-surface-container-lowest text-light-primary rounded-xl shadow-2xl border border-light-outline-variant/80 border-b-2 border-b-light-secondary overflow-visible">
+
+              <!-- Row 1: Arrival -> Departure (Real Native Date Pickers) -->
+              <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-1.5 px-3.5 pt-3 pb-2.5">
+                <label class="relative flex items-center gap-2 min-w-0 cursor-pointer">
+                  <svg class="w-4 h-4 text-light-secondary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="2"/><line x1="16" y1="2.5" x2="16" y2="6.5"/><line x1="8" y1="2.5" x2="8" y2="6.5"/><line x1="3" y1="9.5" x2="21" y2="9.5"/></svg>
+                  <div class="flex flex-col min-w-0">
+                    <span data-i18n="beddy.arrivalLabel" class="font-label text-[10px] font-bold text-light-secondary uppercase tracking-wider leading-none">ARRIVO</span>
+                    <span id="m-beddy-in-label" class="font-title text-[14px] sm:text-[15px] font-bold text-light-primary leading-tight mt-1 whitespace-nowrap tabular-nums">23 Apr 2027</span>
+                  </div>
+                  <input id="m-beddy-in" type="date" value="2027-04-23" min="2027-04-23" aria-label="Arrival date" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+                </label>
+
+                <svg class="w-3.5 h-3.5 text-light-secondary/80 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"/><polyline points="14 6 20 12 14 18"/></svg>
+
+                <label class="relative flex items-center gap-2 min-w-0 pl-1 cursor-pointer">
+                  <svg class="w-4 h-4 text-light-secondary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="2"/><line x1="16" y1="2.5" x2="16" y2="6.5"/><line x1="8" y1="2.5" x2="8" y2="6.5"/><line x1="3" y1="9.5" x2="21" y2="9.5"/></svg>
+                  <div class="flex flex-col min-w-0">
+                    <span data-i18n="beddy.departureLabel" class="font-label text-[10px] font-bold text-light-secondary uppercase tracking-wider leading-none">PARTENZA</span>
+                    <span id="m-beddy-out-label" class="font-title text-[14px] sm:text-[15px] font-bold text-light-primary leading-tight mt-1 whitespace-nowrap tabular-nums">26 Apr 2027</span>
+                  </div>
+                  <input id="m-beddy-out" type="date" value="2027-04-26" min="2027-04-24" aria-label="Departure date" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+                </label>
               </div>
-              <span class="w-10 h-10 rounded-md bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
-              </span>
-            </a>
+
+              <div class="h-px bg-light-outline-variant/50 mx-3.5"></div>
+
+              <!-- Row 2: Nights | Guests | Coupon | Search -->
+              <div class="flex items-center justify-between gap-2 px-3.5 py-2.5">
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <svg class="w-4 h-4 text-light-secondary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.8 6.8 0 0 0 11 11z"/></svg>
+                  <span id="m-beddy-nights" class="font-title text-[13.5px] font-bold text-light-primary tabular-nums whitespace-nowrap">3N</span>
+                </div>
+
+                <span class="w-px h-5 bg-light-outline-variant/60 shrink-0" aria-hidden="true"></span>
+
+                <button type="button" id="m-beddy-guests-btn" aria-expanded="false" class="flex items-center gap-1.5 min-w-0 text-left cursor-pointer">
+                  <svg class="w-4 h-4 text-light-secondary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg>
+                  <span id="m-beddy-guests-label" class="font-title text-[13.5px] font-bold text-light-primary truncate whitespace-nowrap">2 Adulti</span>
+                </button>
+
+                <span class="w-px h-5 bg-light-outline-variant/60 shrink-0" aria-hidden="true"></span>
+
+                <button type="button" id="m-beddy-coupon-btn" aria-expanded="false" class="flex items-center gap-1.5 min-w-0 text-left cursor-pointer">
+                  <svg class="w-4 h-4 text-light-secondary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M8.5 14.5c1 1.4 2.2 2 3.5 2s2.5-.6 3.5-2"/><circle cx="9.2" cy="10" r="0.7" fill="currentColor" stroke="none"/><circle cx="14.8" cy="10" r="0.7" fill="currentColor" stroke="none"/></svg>
+                  <span id="m-beddy-coupon-label" class="font-title text-[13.5px] font-medium text-light-primary truncate whitespace-nowrap">Coupon</span>
+                </button>
+
+                <button type="button" id="m-beddy-search" aria-label="Search availability on Beddy" class="w-10 h-10 rounded-lg bg-light-secondary hover:bg-dark-secondary-container text-light-on-secondary flex items-center justify-center shrink-0 shadow-sm cursor-pointer transition-colors">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+                </button>
+              </div>
+
+              <!-- Expandable Guests Panel -->
+              <div id="m-beddy-guests-panel" hidden class="border-t border-light-outline-variant/50 px-4 py-3 bg-light-surface-container-low rounded-b-xl space-y-2.5">
+                <div class="flex items-center justify-between">
+                  <span id="m-beddy-adults-txt" class="font-body text-[13.5px] font-bold text-light-primary">Adulti</span>
+                  <div class="flex items-center gap-3">
+                    <button type="button" id="m-adults-minus" class="w-7 h-7 rounded-full border border-light-outline-variant bg-white text-light-primary font-bold flex items-center justify-center cursor-pointer">−</button>
+                    <span id="m-adults-val" class="font-title text-[14px] font-bold w-4 text-center tabular-nums">2</span>
+                    <button type="button" id="m-adults-plus" class="w-7 h-7 rounded-full border border-light-outline-variant bg-white text-light-primary font-bold flex items-center justify-center cursor-pointer">+</button>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span id="m-beddy-children-txt" class="font-body text-[13.5px] font-bold text-light-primary">Bambini (0–11)</span>
+                  <div class="flex items-center gap-3">
+                    <button type="button" id="m-children-minus" class="w-7 h-7 rounded-full border border-light-outline-variant bg-white text-light-primary font-bold flex items-center justify-center cursor-pointer">−</button>
+                    <span id="m-children-val" class="font-title text-[14px] font-bold w-4 text-center tabular-nums">0</span>
+                    <button type="button" id="m-children-plus" class="w-7 h-7 rounded-full border border-light-outline-variant bg-white text-light-primary font-bold flex items-center justify-center cursor-pointer">+</button>
+                  </div>
+                </div>
+                <div id="m-children-ages" class="flex flex-wrap gap-2 pt-1"></div>
+              </div>
+
+              <!-- Expandable Coupon Panel -->
+              <div id="m-beddy-coupon-panel" hidden class="border-t border-light-outline-variant/50 px-4 py-3 bg-light-surface-container-low rounded-b-xl flex items-center gap-2">
+                <input id="m-beddy-coupon-input" type="text" placeholder="Codice coupon" class="flex-1 min-w-0 rounded-md border border-light-outline-variant bg-white px-3 py-1.5 text-[13.5px] text-light-primary uppercase focus:border-light-secondary focus:ring-0">
+                <button type="button" id="m-beddy-coupon-apply" class="px-3 py-1.5 rounded-md bg-light-primary text-light-on-primary text-[12px] font-bold uppercase tracking-wider cursor-pointer">OK</button>
+              </div>
+
+            </div>
           </div>
 
         </div>
@@ -2058,7 +2127,182 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           btn.classList.toggle('text-light-on-surface-variant', !active);
           btn.classList.toggle('hover:text-light-on-surface', !active);
         });
+        if (typeof updateMobileBeddyUI === 'function') updateMobileBeddyUI();
         if (activeLightbox) renderCabinLightbox();
+      }
+
+      // Interactive Mobile & iPad Portrait Beddy Date/Guest/Coupon Bar
+      const mBeddyIn = document.getElementById('m-beddy-in');
+      const mBeddyOut = document.getElementById('m-beddy-out');
+      const mBeddyInLabel = document.getElementById('m-beddy-in-label');
+      const mBeddyOutLabel = document.getElementById('m-beddy-out-label');
+      const mBeddyNights = document.getElementById('m-beddy-nights');
+      const mBeddyGuestsBtn = document.getElementById('m-beddy-guests-btn');
+      const mBeddyGuestsLabel = document.getElementById('m-beddy-guests-label');
+      const mBeddyGuestsPanel = document.getElementById('m-beddy-guests-panel');
+      const mBeddyCouponBtn = document.getElementById('m-beddy-coupon-btn');
+      const mBeddyCouponLabel = document.getElementById('m-beddy-coupon-label');
+      const mBeddyCouponPanel = document.getElementById('m-beddy-coupon-panel');
+      const mBeddyCouponInput = document.getElementById('m-beddy-coupon-input');
+      const mBeddyCouponApply = document.getElementById('m-beddy-coupon-apply');
+      const mBeddySearchBtn = document.getElementById('m-beddy-search');
+      const mAdultsVal = document.getElementById('m-adults-val');
+      const mChildrenVal = document.getElementById('m-children-val');
+      const mChildrenAgesBox = document.getElementById('m-children-ages');
+      const mBeddyAdultsTxt = document.getElementById('m-beddy-adults-txt');
+      const mBeddyChildrenTxt = document.getElementById('m-beddy-children-txt');
+
+      const MOBILE_BEDDY_LOCALE = {
+        it: { months: ['Gen','Feb','Mar','Apr','Mag','Giu','Lug','Ago','Set','Ott','Nov','Dic'], adult: 'Adulto', adults: 'Adulti', children: 'Bambini (0–11)', childShort: 'B', age: 'Età', coupon: 'Coupon', couponPh: 'Codice coupon' },
+        en: { months: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], adult: 'Adult', adults: 'Adults', children: 'Children (0–11)', childShort: 'Ch', age: 'Age', coupon: 'Coupon', couponPh: 'Coupon code' },
+        fr: { months: ['Jan','Fév','Mar','Avr','Mai','Juin','Juil','Août','Sep','Oct','Nov','Déc'], adult: 'Adulte', adults: 'Adultes', children: 'Enfants (0–11)', childShort: 'E', age: 'Âge', coupon: 'Promo', couponPh: 'Code promo' },
+        se: { months: ['Jan','Feb','Mar','Apr','Maj','Jun','Jul','Aug','Sep','Okt','Nov','Dec'], adult: 'Vuxen', adults: 'Vuxna', children: 'Barn (0–11)', childShort: 'B', age: 'Ålder', coupon: 'Kupong', couponPh: 'Rabattkod' }
+      };
+
+      const mState = { adults: 2, children: [], coupon: '' };
+
+      function isoDate(d) {
+        return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+      }
+      function parseIso(s) {
+        const parts = (s || '').split('-').map(Number);
+        return parts.length === 3 ? new Date(parts[0], parts[1] - 1, parts[2]) : new Date(2027, 3, 23);
+      }
+      function addDaysIso(s, days) {
+        const d = parseIso(s);
+        d.setDate(d.getDate() + days);
+        return isoDate(d);
+      }
+      function formatShortDate(s, lang) {
+        const d = parseIso(s);
+        const loc = MOBILE_BEDDY_LOCALE[lang] || MOBILE_BEDDY_LOCALE.it;
+        return d.getDate() + ' ' + loc.months[d.getMonth()] + ' ' + d.getFullYear();
+      }
+      function renderChildAgeInputs() {
+        if (!mChildrenAgesBox) return;
+        const loc = MOBILE_BEDDY_LOCALE[currentLang] || MOBILE_BEDDY_LOCALE.it;
+        mChildrenAgesBox.innerHTML = mState.children.map((age, idx) =>
+          '<label class="flex items-center gap-1.5 text-[12px] text-light-on-surface-variant bg-white border border-light-outline-variant rounded-md px-2 py-1">' +
+            '<span>' + loc.age + ' #' + (idx + 1) + '</span>' +
+            '<select data-child-age-idx="' + idx + '" class="border-0 bg-transparent p-0 pr-5 text-[12.5px] font-bold text-light-primary focus:ring-0">' +
+              Array.from({ length: 12 }, (_, a) => '<option value="' + a + '"' + (a === age ? ' selected' : '') + '>' + a + '</option>').join('') +
+            '</select>' +
+          '</label>'
+        ).join('');
+        mChildrenAgesBox.querySelectorAll('select[data-child-age-idx]').forEach((sel) => {
+          sel.addEventListener('change', () => {
+            const idx = Number(sel.getAttribute('data-child-age-idx'));
+            mState.children[idx] = Number(sel.value);
+          });
+        });
+      }
+      function updateMobileBeddyUI() {
+        if (!mBeddyIn || !mBeddyOut) return;
+        const loc = MOBILE_BEDDY_LOCALE[currentLang] || MOBILE_BEDDY_LOCALE.it;
+        const inDate = parseIso(mBeddyIn.value);
+        let outDate = parseIso(mBeddyOut.value);
+        if (outDate <= inDate) {
+          mBeddyOut.value = addDaysIso(mBeddyIn.value, 1);
+          outDate = parseIso(mBeddyOut.value);
+        }
+        mBeddyOut.min = addDaysIso(mBeddyIn.value, 1);
+        const nights = Math.max(1, Math.round((outDate - inDate) / 86400000));
+        if (mBeddyInLabel) mBeddyInLabel.textContent = formatShortDate(mBeddyIn.value, currentLang);
+        if (mBeddyOutLabel) mBeddyOutLabel.textContent = formatShortDate(mBeddyOut.value, currentLang);
+        if (mBeddyNights) mBeddyNights.textContent = nights + 'N';
+        if (mAdultsVal) mAdultsVal.textContent = String(mState.adults);
+        if (mChildrenVal) mChildrenVal.textContent = String(mState.children.length);
+        if (mBeddyAdultsTxt) mBeddyAdultsTxt.textContent = loc.adults;
+        if (mBeddyChildrenTxt) mBeddyChildrenTxt.textContent = loc.children;
+        if (mBeddyGuestsLabel) {
+          const aWord = mState.adults === 1 ? loc.adult : loc.adults;
+          mBeddyGuestsLabel.textContent = mState.children.length > 0
+            ? mState.adults + ' ' + aWord + ' +' + mState.children.length + loc.childShort
+            : mState.adults + ' ' + aWord;
+        }
+        if (mBeddyCouponLabel) mBeddyCouponLabel.textContent = mState.coupon || loc.coupon;
+        if (mBeddyCouponInput) mBeddyCouponInput.placeholder = loc.couponPh;
+        renderChildAgeInputs();
+      }
+
+      if (mBeddyIn && mBeddyOut) {
+        const opening = '2027-04-23';
+        const todayIso = isoDate(new Date());
+        const startIso = todayIso > opening ? todayIso : opening;
+        mBeddyIn.min = startIso;
+        mBeddyIn.value = startIso;
+        mBeddyOut.min = addDaysIso(startIso, 1);
+        mBeddyOut.value = addDaysIso(startIso, 3);
+
+        mBeddyIn.addEventListener('change', () => {
+          if (parseIso(mBeddyOut.value) <= parseIso(mBeddyIn.value)) {
+            mBeddyOut.value = addDaysIso(mBeddyIn.value, 2);
+          }
+          updateMobileBeddyUI();
+        });
+        mBeddyOut.addEventListener('change', updateMobileBeddyUI);
+
+        if (mBeddyGuestsBtn && mBeddyGuestsPanel) {
+          mBeddyGuestsBtn.addEventListener('click', () => {
+            const willOpen = mBeddyGuestsPanel.hidden;
+            if (mBeddyCouponPanel) mBeddyCouponPanel.hidden = true;
+            if (mBeddyCouponBtn) mBeddyCouponBtn.setAttribute('aria-expanded', 'false');
+            mBeddyGuestsPanel.hidden = !willOpen;
+            mBeddyGuestsBtn.setAttribute('aria-expanded', String(willOpen));
+          });
+        }
+        if (mBeddyCouponBtn && mBeddyCouponPanel) {
+          mBeddyCouponBtn.addEventListener('click', () => {
+            const willOpen = mBeddyCouponPanel.hidden;
+            if (mBeddyGuestsPanel) mBeddyGuestsPanel.hidden = true;
+            if (mBeddyGuestsBtn) mBeddyGuestsBtn.setAttribute('aria-expanded', 'false');
+            mBeddyCouponPanel.hidden = !willOpen;
+            mBeddyCouponBtn.setAttribute('aria-expanded', String(willOpen));
+            if (willOpen && mBeddyCouponInput) mBeddyCouponInput.focus();
+          });
+        }
+        document.getElementById('m-adults-minus')?.addEventListener('click', () => {
+          if (mState.adults > 1) { mState.adults -= 1; updateMobileBeddyUI(); }
+        });
+        document.getElementById('m-adults-plus')?.addEventListener('click', () => {
+          if (mState.adults < 4) { mState.adults += 1; updateMobileBeddyUI(); }
+        });
+        document.getElementById('m-children-minus')?.addEventListener('click', () => {
+          if (mState.children.length > 0) { mState.children.pop(); updateMobileBeddyUI(); }
+        });
+        document.getElementById('m-children-plus')?.addEventListener('click', () => {
+          if (mState.children.length < 2) { mState.children.push(6); updateMobileBeddyUI(); }
+        });
+        if (mBeddyCouponApply && mBeddyCouponInput) {
+          const applyCoupon = () => {
+            mState.coupon = mBeddyCouponInput.value.trim().toUpperCase();
+            mBeddyCouponPanel.hidden = true;
+            mBeddyCouponBtn.setAttribute('aria-expanded', 'false');
+            updateMobileBeddyUI();
+          };
+          mBeddyCouponApply.addEventListener('click', applyCoupon);
+          mBeddyCouponInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); applyCoupon(); } });
+        }
+        if (mBeddySearchBtn) {
+          mBeddySearchBtn.addEventListener('click', () => {
+            const bLang = BEDDY_LANG[currentLang] || 'en';
+            const payload = {
+              booking_widget_code: '9dddb00bb719d',
+              date_from: mBeddyIn.value,
+              date_to: mBeddyOut.value,
+              currency: 'EUR',
+              lang: bLang,
+              coupon_code: mState.coupon || null,
+              rooms: [{ adults: mState.adults, children: mState.children.slice() }],
+              searchOrigin: 'beddybar',
+              unlock_key: []
+            };
+            const b64 = btoa(JSON.stringify(payload));
+            const url = 'https://hotelposeidonterracina.beddy.io?search=' + encodeURIComponent(b64) + '&lang=' + bLang;
+            window.open(url, '_blank', 'noopener,noreferrer');
+          });
+        }
+        updateMobileBeddyUI();
       }
 
       document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
